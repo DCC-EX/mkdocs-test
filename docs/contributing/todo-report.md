@@ -20,16 +20,19 @@ Scanned roots: `C:\Users\akers\OneDrive\github\github_doco\mkdocs-test\docs`, `C
 
 ## Urgent TODOs
 
-Total urgent TODO matches: 2
+Total urgent TODO matches: 5
 
 | File | Line | Line text |
 | --- | ---: | --- |
 | [docs/enhance/rosters.md](../enhance/rosters.md) | 44 | ==TODO== URGENT - needs detailed instructions for Roster Editing with a Web Browser. |
+| [docs/reference/tools/serial-monitor.md](../reference/tools/serial-monitor.md) | 47 | ==TODO== URGENT - Add section for VSC/PIO as it will not be possible to compile with the Arduino IDE after v5.9 |
+| [docs/prepare-to-use/vscode-pio/index.md](../prepare-to-use/vscode-pio/index.md) | 3 | ==TODO== URGENT - Page for Installing EX-CommandStation with VSCode and PlatformIO |
+| [docs/prepare-to-use/vscode-pio/installing-vsc-and-pio.md](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) | 3 | ==TODO== URGENT - Page for Installing the VSCode and PlatformIO Software |
 | [docs/news/articles/20261021b.md](../news/articles/20261021b.md) | 17 | ==TODO== URGENT - New in Version 6.0 new article. Plus change the date and file name of this file. Plus link in main.py needs to be changed to the new file name. |
 
 ## High Priority TODOs
 
-Total high priority TODO matches: 19
+Total high priority TODO matches: 16
 
 | File | Line | Line text |
 | --- | ---: | --- |
@@ -41,16 +44,13 @@ Total high priority TODO matches: 19
 | [docs/reference/nodes/compiling.md](../reference/nodes/compiling.md) | 3 | ==TODO== HIGH - Compiling a Node page |
 | [docs/reference/nodes/index.md](../reference/nodes/index.md) | 60 | ( ==TODO== HIGH - Nodes - Installer assist in managing this?) |
 | [docs/reference/tools/diagnostic-tools.md](../reference/tools/diagnostic-tools.md) | 3 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
-| [docs/reference/tools/serial-monitor.md](../reference/tools/serial-monitor.md) | 47 | ==TODO== HIGH - add Serial Monitor VSC/PIO section |
-| [docs/reference/tools/serial-monitor.md](../reference/tools/serial-monitor.md) | 53 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
 | [docs/reference/microcontrollers/nucleo/nucleo-drivers.md](../reference/microcontrollers/nucleo/nucleo-drivers.md) | 8 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
 | [docs/reference/hardware/hal/hal-config.md](../reference/hardware/hal/hal-config.md) | 3 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
 | [docs/products/ex-fastclock/installation.md](../products/ex-fastclock/installation.md) | 12 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
-| [docs/prepare-to-use/installer/platformio.md](../prepare-to-use/installer/platformio.md) | 5 | ==TODO== - provide setup help for VSC/PlatformIO. |
-| [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 26 | ==TODO== HIGH - Adding to your myAutomation.h in VSC/PIO |
-| [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 32 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
-| [docs/enhance/exrail/cookbooks/big-picture/stage2.md](../enhance/exrail/cookbooks/big-picture/stage2.md) | 115 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
-| [docs/contributing/code/contributing-code.md](code/contributing-code.md) | 13 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9--&gt; |
+| [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 26 | ==TODO== HIGH - Adding to your myAutomation.h in [VSC/PIO](../../prepare-to-use/vscode-pio/index.md) |
+| [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 32 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9--&gt; |
+| [docs/enhance/exrail/cookbooks/big-picture/stage2.md](../enhance/exrail/cookbooks/big-picture/stage2.md) | 115 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9--&gt; |
+| [docs/contributing/code/contributing-code.md](code/contributing-code.md) | 13 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9--&gt; |
 | snippets/use/connect-and-use-a-wifi-throttle.md | 3 | &lt;!-- ==TODO== need to include an iOS app instructions --&gt; |
 
 ## Medium priority TODOs
@@ -142,8 +142,8 @@ Total low priority TODO matches: 133
 | [docs/reference/serial-commands/serial-command-dd-servo_not_in_nav.md](../reference/serial-commands/serial-command-dd-servo_not_in_nav.md) | 53 | * ==TODO== LOW - Example Commands |
 | [docs/reference/serial-commands/serial-command-dd-servo_not_in_nav.md](../reference/serial-commands/serial-command-dd-servo_not_in_nav.md) | 57 | * ==TODO== LOW - Example Responses |
 | [docs/reference/serial-commands/serial-command-dd-wifi_not_in_nav.md](../reference/serial-commands/serial-command-dd-wifi_not_in_nav.md) | 63 | ==TODO== LOW - Example Responses |
-| [docs/reference/serial-commands/serial-command-dd_ack_not_in_nav.md](../reference/serial-commands/serial-command-dd_ack_not_in_nav.md) | 77 | ==TODO== LOW - Example Commands |
-| [docs/reference/serial-commands/serial-command-dd_ack_not_in_nav.md](../reference/serial-commands/serial-command-dd_ack_not_in_nav.md) | 81 | ==TODO== LOW - Example Responses |
+| [docs/reference/serial-commands/serial-command-dd_ack_not_in_nav.md](../reference/serial-commands/serial-command-dd_ack_not_in_nav.md) | 78 | ==TODO== LOW - Example Commands |
+| [docs/reference/serial-commands/serial-command-dd_ack_not_in_nav.md](../reference/serial-commands/serial-command-dd_ack_not_in_nav.md) | 82 | ==TODO== LOW - Example Responses |
 | [docs/reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md](../reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md) | 28 | * **numEntries**: ==TODO== LOW - explain the &lt;D EEPROM «numEntries»&gt;`` parameter |
 | [docs/reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md](../reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md) | 34 | ==TODO== LOW - Responses |
 | [docs/reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md](../reference/serial-commands/serial-command-dd_and_e_and_ee_not_in_nav.md) | 50 | * ==TODO== LOW - Example Commands |

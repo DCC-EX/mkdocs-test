@@ -151,6 +151,8 @@ plugins:
         'enhance/nodes.md': 'reference/nodes/index.md'
         'enhance/exrail/cookbooks/nodes.md': 'reference/nodes/cookbooks/index.md'
         
+        'installer/platformio.md': 'prepare-to-use/vscode-pio/index.md'
+
         'prepare-to-use/next-steps.md': 'throttles/index.md'
         'prepare-to-use/installer/installer.md': 'prepare-to-use/installer/index.md'
 

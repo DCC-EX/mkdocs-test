@@ -13,7 +13,7 @@ With a Serial Monitor you can:
 
 ## What is a Serial Monitor and Why Do I Need One?
 
-A Serial Monitor, or Device Monitor, is another name for a "terminal" program. It is software that runs on your computer or phone and connects to a serial port, like the USB connector on an Arduino, and lets you interact with your Command Station. The Arduino IDE has one built in as does our very own **EX-Installer**, which makes it a bit of a "Swiss Army Knife" in that it provides a way to upload software to your Command Station, and connect to it to view logs and send manual commands. If anything goes wrong with the **EX-CommandStation**, we will ask you to check the startup log with a Serial Monitor.
+A Serial Monitor, or Device Monitor, is another name for a "terminal" program. It is software that runs on your computer or phone and connects to a serial port, like the USB connector on an Arduino, and lets you interact with your Command Station. The [VSCode](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) and Arduino IDE have one built in as does our very own **EX-Installer**, which makes it a bit of a "Swiss Army Knife" in that it provides a way to upload software to your Command Station, and connect to it to view logs and send manual commands. If anything goes wrong with the **EX-CommandStation**, we will ask you to check the startup log with a Serial Monitor.
 
 If you know how to use a terminal program it is as simple as connecting your device to the Command Station, opening a session and selecting the right baud rate (115200) and line endings (Carriage Return and Line Feed). For the rest of us, we will include detailed instructions on how to use a computer or a phone app to connect to your Command Station.
 
@@ -44,17 +44,17 @@ For details, refer to [Issuing Direct Commands with EX-Installer](/products/ex-w
 
 ## Connect with the VSCode's Serial Monitor
 
-==TODO== HIGH - add Serial Monitor VSC/PIO section
+==TODO== URGENT - Add section for VSC/PIO as it will not be possible to compile with the Arduino IDE after v5.9
+
+See also [Install the VSCode and PlatformIO Software](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md)
 
 ----
 
 ## Connect with the Arduino IDE Serial Monitor
 
-<!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9-->
+!!! important "The Arduino IDE is not supported from v5.9"
 
-!!! important "The Arduino IDE is not recommended and not supported after v5.9"
-
-    While it is possible use the Arduino IDE, we *seriously* **DO NOT RECOMMEND IT** for anyone that is technically inexperienced. It is an order of magnitude more complex and much slower.
+    It will not be possible to install the **EX-CommandStation** software using the Arduino IDE from version 5.9.
 
     Just run **EX-Installer** and open the serial monitor in the [EX-Installer Device Monitor](../../prepare-to-use/installer/testing.md).
 

@@ -1,6 +1,7 @@
 nav:
   - Prepare to Use: index.md
   - Install the Software <br/><small>(EX-Installer)</small>: installer
-  - Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>: connecting
+  - <br/>Install the Software <br/><small><small>(VSCode &amp; PIO - Advanced users only!)</small></small> : vscode-pio
+  - <br/>Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>: connecting
   - Test Your Command Station<br/><br/>: testing.md
   - <br/><i>Next Steps</i> <br/>Select a Throttle: next-steps.md

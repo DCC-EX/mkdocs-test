@@ -98,5 +98,3 @@ Should you wish to visit a friend and temporarily connect to their home network 
 ```cpp
 <D WIFI SHOW>
 ```
-
-
