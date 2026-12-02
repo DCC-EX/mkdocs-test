@@ -2694,6 +2694,8 @@
       
         
       
+        
+      
     
     
     
@@ -3299,8 +3301,6 @@
       
         
       
-        
-      
     
     
     
@@ -3316,14 +3316,14 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../prepare-to-use/connecting/" class="md-nav__link ">
+            <a href="../../prepare-to-use/vscode-pio/" class="md-nav__link ">
               
   
   
   <span class="md-ellipsis">
     
   
-    Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>
+    <br>Install the Software <br><small><small>(VSCode &amp; PIO - Advanced users only!)</small></small>
   
 
     
@@ -3345,7 +3345,112 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>
+    <br>Install the Software <br><small><small>(VSCode &amp; PIO - Advanced users only!)</small></small>
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../prepare-to-use/vscode-pio/installing-vsc-and-pio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install the VSCode and PlatformIO Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../prepare-to-use/connecting/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <br>Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    <br>Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>
   
 
           </label>
@@ -12834,7 +12939,7 @@
 <p>The <strong>EX-sensorCAM</strong> uses the 32bit ESP32-S <abbr title="ESP32, Nucleo, or Arduino Mega">microcontroller</abbr> with an <strong>OV2640</strong> camera module.<br>
 It requires a 4Mbyte PSRAM for image storage and a built in WiFi aerial.  It also has 3Mb of available program storage, EPROM memory for parameters, and 327kbytes of dynamic memory.</p>
 <h2 id="software-requirements">Software requirements<a class="headerlink" href="#software-requirements" title="Permanent link">¶</a></h2>
-<p>The <abbr title="Not recommended. Not Supported after v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> or <abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSC</abbr>/PIO is recommended for the sensorCAM and, if used, the connected <strong>EX-CommandStation</strong> DCC-EX-CS software (5.4.16+) with <strong><abbr title="&quot;EXtended Railroad Automation Instruction Language&quot; DCC-EX's scripting Language">EXRAIL</abbr></strong>.
+<p>The <abbr title="Not recommended. Not Supported from v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> or <abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSC</abbr>/PIO is recommended for the sensorCAM and, if used, the connected <strong>EX-CommandStation</strong> DCC-EX-CS software (5.4.16+) with <strong><abbr title="&quot;EXtended Railroad Automation Instruction Language&quot; DCC-EX's scripting Language">EXRAIL</abbr></strong>.
 The ESP32-CAM has an Arduino library of software that is needed to enable the camera image manipulation and the WiFi imaging of the railroad/railway.
 In addition, the <strong>Processing 4</strong> application is highly desired to enable railroad/railway images to be captured and sensor positions to be located and seen, as the Arduino or <abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSC</abbr>/PIO IDE cannot give visual feedback.</p>
 <p>You can download Processing from <a href="https://processing.org/">the website</a></p>
@@ -12848,7 +12953,7 @@ A 30 page manual is provided to assist with this process.</p>
 <h2 id="outline-of-install-process">Outline of install process<a class="headerlink" href="#outline-of-install-process" title="Permanent link">¶</a></h2>
 <ol>
 <li>Acquire ESP32-CAM and MB or ESP32-WROVER-CAM and 38P/v4 expander board with OV2640.</li>
-<li>install <abbr title="Not recommended. Not Supported after v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> or <abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSC</abbr>/PIO with the ESP32 libraries (includes a WiFi CAM example)</li>
+<li>install <abbr title="Not recommended. Not Supported from v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> or <abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSC</abbr>/PIO with the ESP32 libraries (includes a WiFi CAM example)</li>
 <li>Load the CAM with the WiFi (webCAM) example and test.</li>
 <li>Install the sensorCAM.ino software and configure.</li>
 <li>Test the basic sensorCAM functions to confirm functional install.</li>
