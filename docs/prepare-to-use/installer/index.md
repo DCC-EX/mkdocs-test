@@ -9,8 +9,8 @@ With the exception of a **EX-CommandStation/Booster 1 Express** [EX-CSB1](../../
 The options to install the software include:
 
 - [EX-Installer](index.md) Recommended
-- [VSCode/PlatformIO](platformio.md)
-- Arduino IDE ***(Not recommended. Not supported after v5.9)***
+- [VSCode/PlatformIO](../vscode-pio/index.md)
+- Arduino IDE ***(Not recommended. Not supported from v5.9)***
 
 The recommended approach is to let the process be managed by **EX-Installer** which is responsible for obtaining the relevant software and libraries, merging your custom configurations and mind-bending automations, locating the USB connection to your device,  compiling and downloading the result and showing the serial log from your device if required.
 
@@ -18,7 +18,7 @@ Since every layout is essentially a prototype, and there are a huge variety of h
 
 ## Recommended Method
 
-We highly recommend using **EX-Installer** to configure and install **EX-CommandStation**, **EX-IOExpander**, and **EX-Turntable** in preference to using the Arduino IDE or VSCode/PIO for all but highly technical users. (See [alternates](#alternatives-to-the-ex-installer) below.)
+We highly recommend using **EX-Installer** to configure and install **EX-CommandStation**, **EX-IOExpander**, and **EX-Turntable** in preference to using the Arduino IDE or [VSCode/PlatformIO](../vscode-pio/index.md) for all but highly technical users. (See [alternates](#alternatives-to-the-ex-installer) below.)
 
 **EX-Installer** is aimed to be easy to use, and also supports getting help and support by providing the mechanism to obtain log files and monitor your device which is necessary to provide sufficient information to get help.
 
@@ -38,7 +38,7 @@ Sometimes our software gets blocked by antivirus applications. If you see any er
 
 ## Alternatives to the EX-Installer
 
-Experienced programmers or those wishing to develop new features or products will generally find [VSCode/PlatformIO](platformio.md) a more powerful and familiar option.
+Experienced programmers or those wishing to develop new features or products will generally find [VSCode/PlatformIO](../vscode-pio/index.md) a more powerful and familiar option.
 
 Methods involving downloading zip files have caused  support issues in the past, are troublesome and not recommended.
 
