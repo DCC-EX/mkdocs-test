@@ -42,4 +42,4 @@ Experienced programmers or those wishing to develop new features or products wil
 
 Methods involving downloading zip files have caused  support issues in the past, are troublesome and not recommended.
 
-Use of the Arduino IDE is discouraged and not covered in this documentation as it has far less functionality than VSCode and has limitations with respect to compiler and library options.
+Use of the Arduino IDE is discouraged and not covered in this documentation as it a) has far less functionality than VSCode b) has limitations with respect to compiler and library options and c) is not able to be used to install the **EX-CommandStation** software from version 5.9 onwards.
