@@ -101,6 +101,10 @@ You can also connect the display to the motor shield's I2C headers.
 
 If installing with **EX-Installer**, refer to [installing an optional display](../../../prepare-to-use/installer/install-cs.md#optional-lcd-or-oled-display) to configure a single display with your **EX-CommandStation**.
 
+!!! IMPORTANT inline end "Arduino IDE is not supported from v5.9"
+
+    The Arduino IDE cannot be used to install the **EX-CommandStation** software from  version 5.9.  
+
 If you are using the Arduino IDE or [VSCode with PlatformIO](../../../prepare-to-use/vscode-pio/index.md), you will need to edit "config.h" to enable your display option. Look for this section in "config.example.h" to define the display:
 
 ```cpp
@@ -131,7 +135,7 @@ Uncomment or edit the appropriate line for your display type.
 
 ## Combine IP address and port on OLED
 
-!!! note: "EX-Installer cannon be used"
+!!! note: "EX-Installer cannont be used"
 
   As this requires modifying part of the **EX-CommandStation** software, exercise caution with these edits, and note that it will also prevent installing via **EX-Installer** as you will be effectively preventing it from managing the software for you.
 

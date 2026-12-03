@@ -69,14 +69,14 @@ li:not(.md-nav__item, .md-tabs__item) a {
     - [EX-CSB1 - Next Steps <small>(<br/><i>EX-CSB1 Next Steps</i><br/>Installing &amp; Testing)</small>](../purchasing/next-steps.md)
 - **<small><small>or &nbsp;</small></small>Self Build**
     - [Build Your Own **EX-CommandStation** <small>(Build Your Own)</small>](../diy/diy.md)
-    - [Easy build - Arduino Mega + EX-MotorShield8874 <small>(Easy Build<small> - Arduino Mega + EX-8874</small>)</small>](../diy/mega-easy.md)
-    - [Alternative build - Arduino Mega + Arduino Motor Shield <small>(Harder Build<small> - Arduino Mega + Arduino Motor Shield</small>)</small>](../diy/mega-harder.md)
+    - [Easy build - Arduino Mega + EX-MotorShield8874 <small>(Easy Build<small> - Mega + EX-8874</small>)</small>](../diy/mega-easy.md)
+    - [Alternative build - Arduino Mega + Arduino Motor Shield <small>(Harder Build<small> - Mega + Arduino Motor Shield</small>)</small>](../diy/mega-harder.md)
     - [Complex Build - Nucleo <small>(Complex Build<small> - Nucleo</small>)</small>](../diy/nucleo.md)
     - [Complex Build - ESP32 <small>(Complex Build<small> - ESP32</small>)</small>](../diy/esp32.md)
     - [Selecting a Power Supply](../diy/power.md)
     - [Optionally install WiFi <small>(<br/>Optional WiFi)</small>](../diy/wifi.md)
     - [Optionally install Ethernet <small>(Optional Ethernet)</small>](../diy/ethernet.md)
-    - [Installing EX-CommandStation firmware <small>(<br/><i>Next Steps</i> <br/>Configure &amp; Install)</small>](../diy/installer.md)
+    - [Installing EX-CommandStation firmware <small>(<br/><i>Next Steps</i> <br/>Prepare to Use<br/><small>(Configure &amp; Install)</small>)</small>](../diy/installer.md)
     - [DIY - Other Devices <small>(<br/>Other Devices)</small>](../diy/others.md)
 - **Prepare to Use**
     - [Prepare to Use Your Command Station <small>(Prepare to Use)</small>](../prepare-to-use/index.md)
@@ -92,12 +92,15 @@ li:not(.md-nav__item, .md-tabs__item) a {
             - [Linux](../prepare-to-use/installer/download/download-linux.md)
             - [Download and install on MacOS <small>(macOS)</small>](../prepare-to-use/installer/download/download-mac.md)
             - [Download and install on Windows <small>(Windows x64)</small>](../prepare-to-use/installer/download/download-win.md)
-        - [WiFi configuration <br/><small>(Excluding **EX-CSB1** or ESP32 v5.7.0+)</small> <small>(<br/>Configure WiFi <small><small>(WiFi Shield)</small></small>)</small>](../prepare-to-use/installer/config-wifi-shield.md)
+        - [WiFi configuration <br/><small>(Excluding **EX-CSB1** or ESP32 v5.7.0+)</small> <small>(<br/>Configure WiFi <small><small>(Wifi Shield)</small></small>)</small>](../prepare-to-use/installer/config-wifi-shield.md)
         - [WiFi Configuration for version 5.7.0+ <br/><small>Graphical User Interface Options</small> <small>(Configure WiFi <small><small>(EX&#8209;CSB1&nbsp;&amp;&nbsp;ESP32&nbsp;v5.7.0+&nbsp;Only)</small></small>)</small>](../prepare-to-use/installer/config-wifi-esp32.md)
         - [Testing your installation <small>(<br/>Test Your Installation<br>)</small>](../prepare-to-use/installer/testing.md)
         - [Managing Your Config files - Saving and Reusing <small>(<br/>Manage Config files<small><small> <br/>Saving&nbsp;&amp;&nbsp;Restoring</small></small>)</small>](../prepare-to-use/installer/manage-config-files.md)
         - [Advanced Users - VSCode/PlatformIO <small>(<br/>Advanced Users - VSC/PlatformIO)</small>](../prepare-to-use/installer/platformio.md)
-    - **Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>**
+    - **<br/>Install the Software <br/><small><small>(VSCode &amp; PIO - Advanced users only!)</small></small>**
+        - [Installing the Software with VSCode and PlatformIO <small>(Installing with VSC and PIO)</small>](../prepare-to-use/vscode-pio/index.md)
+        - [Installing the VSCode and PlatformIO Software <small>(Install the VSCode and PlatformIO Software)</small>](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md)
+    - **<br/>Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>**
         - [Connecting to your layout <small>(Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>)</small>](../prepare-to-use/connecting/index.md)
         - [Connecting the EX-CSB1 to Your Layout <small>(Connecting an EX-CSB1)</small>](../prepare-to-use/connecting/connecting-ex-csb1.md)
         - [Connecting to your layout <small>(Connecting a Self-Build)</small>](../prepare-to-use/connecting/connecting-diy.md)
@@ -146,6 +149,7 @@ li:not(.md-nav__item, .md-tabs__item) a {
             - [Buttons and Switches](../enhance/exrail/cookbooks/animation-sensors.md)
             - [DC Track Control](../enhance/exrail/cookbooks/dc-tracks.md)
             - [Emergency stop button](../enhance/exrail/cookbooks/estop-button.md)
+            - [Layout Nodes](../enhance/exrail/cookbooks/nodes.md)
             - [Roster for Similar Sound Locos](../enhance/exrail/cookbooks/roster-similar-locos.md)
             - [Route button control](../enhance/exrail/cookbooks/route-button-control.md)
             - [Time Control](../enhance/exrail/cookbooks/timecontrol.md)
@@ -236,6 +240,7 @@ li:not(.md-nav__item, .md-tabs__item) a {
                 - [I2C Connected DFPlayer <small>(I2C DFPlayer)</small>](../enhance/accessories/various-devices/sounds/i2c-dfplayer.md)
                 - [UDP Audio Driver for DCC-EX <small>(WaveShare)</small>](../enhance/accessories/various-devices/sounds/udpaudio.md)
             - [DS1307 Real Time clock chip <small>(Real Time Clock <small>(DS1307)</small>)</small>](../enhance/accessories/various-devices/ds1307.md)
+    - [Adding Layout Nodes](../enhance/nodes.md)
     - **<br/>TrackManager**
         - [TrackManager](../enhance/trackmanager/index.md)
         - [EX-CSB1 in DCC Booster Mode <small>(DCC Booster Mode <small><small>(EX-CSB1)</small></small>)</small>](../enhance/trackmanager/booster.md)
@@ -252,9 +257,9 @@ li:not(.md-nav__item, .md-tabs__item) a {
 - **Reference**
     - [Full Site Table of Contents <small>(Table of Contents)</small>](toc.md)
     - [Glossary of Terms](glossary.md)
-    - [**EXRAIL** Full Command List <small>(<br/>EXRAIL Commands <small><small>Full&nbsp;List</small></small>)</small>](exrail-command-reference.md)
+    - [**EXRAIL** Full Command List <small>(<br/><b>EXRAIL</b> Commands <small><small>Full&nbsp;List</small></small>)</small>](exrail-command-reference.md)
     - [Grouped DCC-EX EXRAIL Command Reference <small>(... by Function Group)</small>](exrail-commands/exrail-commands.md)
-    - [DCC-EX Serial Command List <small>(Serial Commands <small><small>Full&nbsp;List</small></small>)</small>](serial-commands/serial-command-list.md)
+    - [DCC-EX Serial Command List <small>(<b>Serial</b> Commands <small><small>Full&nbsp;List</small></small>)</small>](serial-commands/serial-command-list.md)
     - [... by Function Group](serial-commands/serial-commands.md)
     - **... Additional Info**
         - [DCC-EX Native/Serial Commands - Overview <small>(Serial Commands Overview)</small>](serial-commands/index.md)
@@ -263,6 +268,21 @@ li:not(.md-nav__item, .md-tabs__item) a {
     - **<br/>Configuration Reference <small><small>(config.h)</small></small>**
         - [Command Station Build Configuration (config.h) <small>(Configuration <small><small>(config.h)</small></small>)</small>](configuration/index.md)
         - [Advanced config.h settings for EX-CommandStation build <small>(Advanced config.h Options)</small>](configuration/advanced-config-h.md)
+    - **Distributed Layout <b>Nodes</b>**
+        - [Introduction to Using Distributed Layout Nodes <small>(Overview)</small>](nodes/index.md)
+        - [Compiling a Node <small>(Compiling)</small>](nodes/compiling.md)
+        - **Cookbooks**
+            - [Nodes Cookbooks <small>(Overview)</small>](nodes/cookbooks/index.md)
+            - [Creating a Mimic Panel Node](nodes/cookbooks/nodes_cookbook_mimic.md)
+            - [Use of Non Volatile Storage](nodes/cookbooks/nodes_cookbook_nvs.md)
+            - [Sensors and VPINs on Nodes](nodes/cookbooks/nodes_cookbook_sensors.md)
+            - [Handling signals in a node](nodes/cookbooks/nodes_cookbook_signals.md)
+            - [Handling turnouts in a node](nodes/cookbooks/nodes_cookbook_turnouts.md)
+            - [Handling turntables in a node](nodes/cookbooks/nodes_cookbook_turntables.md)
+            - [WaneShare-audio-S2 Support](nodes/cookbooks/nodes_cookbook_waveshare.md)
+            - [Displays in nodes](nodes/cookbooks/nodes_displays.md)
+            - [EX-Turntable Onboard](nodes/cookbooks/README_EXTurntable_Onboard.md)
+            - [IO_ServoESP](nodes/cookbooks/README_IO_ServoESP.md)
     - [HAL Device Templates <small>(HAL Device Configuration)</small>](hardware/hal/hal-device-templates.md)
     - **<br/>TrackManager**
         - [TrackManager](trackmanager/index.md)

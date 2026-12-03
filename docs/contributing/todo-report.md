@@ -26,8 +26,8 @@ Total urgent TODO matches: 5
 | --- | ---: | --- |
 | [docs/enhance/rosters.md](../enhance/rosters.md) | 44 | ==TODO== URGENT - needs detailed instructions for Roster Editing with a Web Browser. |
 | [docs/reference/tools/serial-monitor.md](../reference/tools/serial-monitor.md) | 47 | ==TODO== URGENT - Add section for VSC/PIO as it will not be possible to compile with the Arduino IDE after v5.9 |
-| [docs/prepare-to-use/vscode-pio/index.md](../prepare-to-use/vscode-pio/index.md) | 3 | ==TODO== URGENT - Page for Installing EX-CommandStation with VSCode and PlatformIO |
-| [docs/prepare-to-use/vscode-pio/installing-vsc-and-pio.md](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) | 3 | ==TODO== URGENT - Page for Installing the VSCode and PlatformIO Software |
+| [docs/prepare-to-use/vscode-pio/index.md](../prepare-to-use/vscode-pio/index.md) | 5 | ==TODO== URGENT - Page for Installing EX-CommandStation using VSCode and PlatformIO. Needs screenshots and a lot more detail. |
+| [docs/prepare-to-use/vscode-pio/installing-vsc-and-pio.md](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) | 3 | ==TODO== URGENT - Page for Installing the VSCode and PlatformIO Software on your PC.  Needed screenshots. |
 | [docs/news/articles/20261021b.md](../news/articles/20261021b.md) | 17 | ==TODO== URGENT - New in Version 6.0 new article. Plus change the date and file name of this file. Plus link in main.py needs to be changed to the new file name. |
 
 ## High Priority TODOs
