@@ -48,7 +48,7 @@ We also recommend installing *git command line* or *GitHub Desktop* to be able t
     * Pull the changes the CommandStation-EX github repository to a local folder (recommended) using the [git command line](#updating-using-the-git-command-line) or [GitHub Desktop](#updating-using-github-desktop)
 
 2. Connect your device (**EX-CSB1** or microcontroller) to your PC
-3. Select the correct [Environment (microcontroller type)](#environments-microcontroller-types) for you device
+3. Select the correct [Environment (microcontroller type)](#environments-microcontroller-types) for your device
 4. Select the correct USB port
 5. Add or update your ``myConfig.h`` if needed
 6. Add or update your ``myAutomation.h`` if needed
@@ -103,7 +103,7 @@ TODO
 
 * Select the branch you want to pull
 
-![GitHub Desktop Branches](../../_static/images/github-desktop/github-desktop-branches.png)
+![GitHub Desktop Branches](../../_static/images/github-desktop/github-desktop-branches.png){ width=400px }
 
 *
 
@@ -111,7 +111,7 @@ TODO
 
 ## Environments (Microcontroller Types)
 
-You must select the correct environment, which includes the microcontroller type, depending on you hardware and the variant of the **EX-CommandStation** software you want to download.
+You must select the correct environment, which includes the microcontroller type, depending on your hardware and the variant of the **EX-CommandStation** software you want to download.
 
 ![VSCode Environment List](../../_static/images/vscode-and-pio/vscode-enviroment-list.png){ width=400px }
 
