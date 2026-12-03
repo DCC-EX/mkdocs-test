@@ -3378,7 +3378,7 @@
   <span class="md-ellipsis">
     
   
-    Install the VSCode and PlatformIO Software
+    Install VSCode &amp; PIO on Your PC
   
 
     
@@ -13271,6 +13271,10 @@
 <p><mark>TODO</mark> MEDIUM - diagram for connecting the <abbr title="EX-CommandStation/Booster 1 Express">EX-CSB1</abbr> to an <abbr title="Orgenic LED displays">oLED</abbr> via the QWIIC connector</p>
 <h3 id="reconfigure-your-command-station-to-use-a-single-display">Reconfigure your Command Station to use a single display<a class="headerlink" href="#reconfigure-your-command-station-to-use-a-single-display" title="Permanent link">¶</a></h3>
 <p>If installing with <strong>EX-Installer</strong>, refer to <a href="../../../../prepare-to-use/installer/install-cs/#optional-lcd-or-oled-display">installing an optional display</a> to configure a single display with your <strong>EX-CommandStation</strong>.</p>
+<div class="admonition important inline end">
+<p class="admonition-title"><abbr title="Not recommended. Not Supported from v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> is not supported from v5.9</p>
+<p>The <abbr title="Not recommended. Not Supported from v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> cannot be used to install the <strong>EX-CommandStation</strong> software from  version 5.9.  </p>
+</div>
 <p>If you are using the <abbr title="Not recommended. Not Supported from v5.9. Use EX-Installer or Microsoft VScode/PIO">Arduino IDE</abbr> or <a href="../../../../prepare-to-use/vscode-pio/"><abbr title="Microsoft Visual Studio Code. Recommended IDE if EX-Installer is insufficient for your needs.">VSCode</abbr> with <abbr title="Used with Microsoft Visual Studio Code. The recommended IDE if EX-Installer is insufficient for your needs.">PlatformIO</abbr></a>, you will need to edit "config.h" to enable your display option. Look for this section in "config.example.h" to define the display:</p>
 <div class="language-cpp highlight"><pre><span></span><code><span class="w">  </span><span class="c1">/////////////////////////////////////////////////////////////////////////////////////</span>
 <span class="w">  </span><span class="c1">//</span>
@@ -13296,7 +13300,7 @@
 </code></pre></div>
 <p>Uncomment or edit the appropriate line for your display type.</p>
 <h2 id="combine-ip-address-and-port-on-oled">Combine IP address and port on <abbr title="Orgenic LED displays">OLED</abbr><a class="headerlink" href="#combine-ip-address-and-port-on-oled" title="Permanent link">¶</a></h2>
-<p>!!! note: "EX-Installer cannon be used"</p>
+<p>!!! note: "EX-Installer cannont be used"</p>
 <p>As this requires modifying part of the <strong>EX-CommandStation</strong> software, exercise caution with these edits, and note that it will also prevent installing via <strong>EX-Installer</strong> as you will be effectively preventing it from managing the software for you.</p>
 <p>To use <abbr title="Orgenic LED displays">OLED</abbr> displays with your <strong>EX-CommandStation</strong>, you can save line LCD5 used for the port number and combine it with line LCD4 IP address.</p>
 <p>Be aware that the combined IP address and port number can easily exceed 20 characters, which will exceed the display width.</p>
@@ -13353,7 +13357,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 2, 2026 22:47:58 UTC">December 2, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 3, 2026 22:04:58 UTC">December 3, 2026</span>
   </span>
 
     
