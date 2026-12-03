@@ -6,13 +6,13 @@
 
 Visual Studio Code (VSCode) with the PlatformIO (PIO) extension is the recommended way for advanced users to install the **EX-CommandStation** software if **EX-Installer** is not sufficient for their needs.
 
-Visual Studio Code (VSCode) with the PlatformIO (PIO) needs to be installed on a Windows, macOS or Linux PC or laptop to install .
+Visual Studio Code (VSCode) with the PlatformIO (PIO) needs to be installed on a Windows, macOS or Linux PC or laptop to install.
 
 We also recommend installing *git command line* or *GitHub Desktop* to be able to manage your local copy of the **EX-CommandStation** GitHub repository.
 
-!!! IMPORTANT "Arduino IDE is not supported from v5.9"
+!!! NOTE inline end "Arduino IDE is not supported from v5.9"
 
-    The Arduino IDE cannot be used to install the **EX-CommandStation** software from  version 5.9.  
+    The Arduino IDE cannot be used to install the **EX-CommandStation** software from  version 5.9. Hence the need for VSCode.
 
 !!! IMPORTANT "Not Recommended for novice users"
 
