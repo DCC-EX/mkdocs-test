@@ -1,6 +1,6 @@
 # Sensors
 
-Sensors become necessary when you wish to add automated control of accessories or trains, or you wish to add a control panel separate from the functions of your throttle. Each sensor device can trigger actions or be read in [EXRAIL](?EXRAIL) or be passed up to a PC controller such as JMRI, RocRail or iTrain.
+Sensors become necessary when you wish to add automated control of accessories or trains, or you wish to add a control panel separate from the functions of your throttle. Each sensor device can trigger actions or be read in [EXRAIL](?EXRAIL) or be passed up to a PC controller such as JMRI or iTrain.
 
 Sensor devices include
 
