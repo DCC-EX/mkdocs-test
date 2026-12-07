@@ -25,7 +25,7 @@ We also recommend installing *git command line* or *GitHub Desktop* to be able t
 1. Download and install the latest version of [Visual Studio Code from Microsoft](https://code.visualstudio.com/) on your PC
 2. Run VSCode and click on the 'extensions' icon on the left. Install "PlatformIO IDE for VSCode" and the "Arduino Framework" support
 
-    ![PlatformIO](../../_static/images/vscode-and-pio/vscode-pio.png){ width=200px }
+    ![PlatformIO](../../_static/images/vscode-and-pio/vscode-pio.png){ width=400px }
 
 3. Optional, but Recommended:
 
