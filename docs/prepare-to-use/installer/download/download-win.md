@@ -16,16 +16,23 @@ hide:
 
 If your browser shows a warning like
 
-![warning](/_static/images/ex-installer/win_download1.png)
+![warning](../../../_static/images/ex-installer/win_download1.png)
 
 you will need to select the "..." and select "Keep". On the next dialog
 
-![warning](/_static/images/ex-installer/win_download2.png)
+![warning](../../../_static/images/ex-installer/win_download2.png)
 
 Select "Show more" and "Keep Anyway".
 
 You should see
 
-![open dialog](/_static/images/ex-installer/win_download3.png)
+![open dialog](../../../_static/images/ex-installer/win_download3.png)
 
 and you can now select "Open file" to run the installer.
+
+----
+
+!!! IMPORTANT "Versions from 5.9 are not supported"
+
+    **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+    *The current production version, 5.6.x, is still fully supported.*

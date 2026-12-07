@@ -18,3 +18,10 @@ hide:
 ```bash
     ./EX-Installer-Linux64
 ```
+
+----
+
+!!! IMPORTANT "Versions from 5.9 are not supported"
+
+    **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+    *The current production version, 5.6.x, is still fully supported.*

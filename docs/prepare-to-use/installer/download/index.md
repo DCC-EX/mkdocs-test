@@ -16,3 +16,8 @@ See these pages for additional information on how to run setup the app to run. (
 
 !!! IMPORTANT "Not supported on Windows 7 or rPi!"
     There is no support for **EX-Installer** on Windows 7, nor 32-bit operating systems such as Windows x32 or RaspberryPi OS.
+
+!!! IMPORTANT "Versions from 5.9 are not supported"
+
+     **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+     *The current production version, 5.6.x, is still fully supported.*

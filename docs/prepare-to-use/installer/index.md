@@ -34,7 +34,14 @@ Sometimes our software gets blocked by antivirus applications. If you see any er
 [macOS](./download/download-mac.md){ .md-button }
 [Linux x64](./download/download-linux.md){ .md-button }
 
-**NOTE:** There is no support for **EX-Installer** on Windows 7, nor 32-bit operating systems such as Windows x32 or RaspberryPi OS.
+!!! note "Windows 7, Window sx32a and RaspberryPi are not supported"
+
+    There is no support for **EX-Installer** on Windows 7, nor 32-bit operating systems such as Windows x32 or RaspberryPi OS.
+
+!!! note "Versions from 5.9 are not supported"
+
+     **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+     *The current production version, 5.6.x, is still fully supported.*
 
 ## Alternatives to the EX-Installer
 
