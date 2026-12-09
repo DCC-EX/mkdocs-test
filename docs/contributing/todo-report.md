@@ -104,12 +104,14 @@ Total medium priority TODO matches: 42
 
 ## Low priority TODOs
 
-Total low priority TODO matches: 133
+Total low priority TODO matches: 135
 
 | File | Line | Line text |
 | --- | ---: | --- |
 | [docs/contributing/release-checklist.md](release-checklist.md) | 128 | - ==TODO== LOW - Need to change the &#x27;WiThrottle&#x27; iOS app references to &#x27;ThrottleCard&#x27; |
+| [docs/enhance/third-party.md](../enhance/third-party.md) | 7 | &lt;!-- ==TODO== LOW - Add other products --&gt; |
 | [docs/news/index.md](../news/index.md) | 13 | &lt;!-- ==TODO== LOW - Notes on how to get the RSS feed here when figured out. --&gt; |
+| [docs/support/third-party-support.md](../support/third-party-support.md) | 9 | &lt;!-- ==TODO== LOW - Add other products --&gt; |
 | [docs/throttles/loco-programming/programming-tips.md](../throttles/loco-programming/programming-tips.md) | 13 | ==TODO== LOW - Fill this page out. |
 | [docs/reference/command-station-architecture/io-device-drivers.md](../reference/command-station-architecture/io-device-drivers.md) | 176 | This will need to be done in the ==TODO== LOW -  :doc:`Arduino-IDE &lt;/ex-commandstation/advanced-setup/installation-options/arduino-ide&gt;`, so first make sure you have followed these steps to load up the |Arduino IDE|. |
 | [docs/reference/command-station-architecture/io-device-drivers.md](../reference/command-station-architecture/io-device-drivers.md) | 180 | First you will need to add a new file, just like the ==TODO== LOW - :ref:`config.h file &lt;ex-commandstation/advanced-setup/installation-options/arduino-ide:Copy the config.example.h file (or rename it)&gt;`. |
