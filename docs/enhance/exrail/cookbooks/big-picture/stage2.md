@@ -110,7 +110,7 @@ More information on the config files can be found on the [Managing Config Files]
 
 ----
 
-#### Using the Arduino IDE (Note Recommended. Not Supported from v5.9)
+#### Using the Arduino IDE (Not Recommended. Not Supported from v5.9)
 
 <!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9-->
 
@@ -181,5 +181,3 @@ There are three ways to load & store your Locomotive Icon Image in Engine Driver
 * In the Recent Locos list you *can not* add images to locos entered by a DCC address. (i.e. not from the roster)
 
 Also refer to the [Engine Driver Loco Icon Documentation](https://flash62au.github.io/EngineDriver_Home/configuration/loco_icons.html?highlight=images) for more information.
-
-

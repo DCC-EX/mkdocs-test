@@ -5,11 +5,9 @@ hide:
 
 # Nucleo - USB Drivers
 
-<!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9-->
-
 ## Required for Windows
 
-When using any of the NUCLEO series microcontrollers with Microsoft Windows, you will need to install their STLink USB drivers in order to be able to upload software to them and use the [serial monitor](../../tools/serial-monitor.md) in either [VSCode/PlatformIO](../../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) or the Arduino IDE.
+When using any of the NUCLEO series microcontrollers with Microsoft Windows, you will need to install their STLink USB drivers in order to be able to upload software to them and use the [serial monitor](../../tools/serial-monitor.md) in [VSCode/PlatformIO](../../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md).
 
 !!! note "Note"
 

@@ -9,7 +9,7 @@ This repository currently contains two branches:
 
 ## Libraries
 
-<!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9-->
+<!-- ==TODO== LOW - change the references on this page/section from the Arduino IDE to VSC/PIO -->
 
 The project requires three libraries:
 

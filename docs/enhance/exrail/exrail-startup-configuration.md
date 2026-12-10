@@ -38,7 +38,7 @@ This will need to be done in the Install using the Arduino IDE, so first make su
     While it is possible install the software, up to version 5.8, using the Arduino IDE, we seriously ***DO NOT RECOMMEND IT*** for a novice users. It is an order of magnitude more complex, much slower, and with a very high probability of getting something wrong unless you really know what you are doing.  
     The **EX‑Installer** will meet 100% of the needs of a most users with considerably less effort.
 
-==TODO== MEDIUM - Adding to your myAutomation.h in the Arduino IDE
+==TODO== MEDIUM - Adding to your myAutomation.h in the VSCode
 
 ----
 
@@ -82,5 +82,3 @@ Adding this line to mySetup.h will cause the track power to turn on automaticall
 ```c++
 PARSE("<1>");  // Turn track power on at startup
 ```
-
-

@@ -10,17 +10,18 @@ If you reach out on discord, we have areas reserved for developers to discuss te
 
 ## Development Environment
 
-<!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9-->
+[PlatformIO IDE for VSCode](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) is required. If you haven't yet used it, it is an easy to learn and easy to use IDE that really shines for embedded development and the Arduino based hardware we use. For more information go to the [PlatformIO website](https://platformio.org/).
 
-We recommend using [PlatformIO IDE for VSCode](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md). If you haven't yet used it, it is an easy to learn and easy to use IDE that really shines for embedded development and the Arduino based hardware we use. For more information go to the [PlatformIO website](https://platformio.org/).
-
-* Download and install the latest version of the Arduino IDE ***(Not recommended. Not supported from v5.9)***
-* Download and install the latest version of Visual Studio Code from Microsoft
+* Download and install the latest version of [Visual Studio Code (VSCode)](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) from Microsoft
 * Run VSCode and click on the "extensions" icon on the left. Install "PlatformIO IDE for VSCode" and the "Arduino Framework" support
 
 If you don't see C/C++ Installed in the list, install that too. We also recommend installing the Gitlens extension to make working with Git and GitHub even easier.
 
 You may ask if you can use Visual Studio Code, or even a text editor and the answer is "of course" if you know what you are doing. Since you are just changing text files, you can use whatever you like as long as your commits and pull requests can be merged in GitHub. However, it will be much easier to follow our coding standards if you have an IDE that can automatically format things for you.
+
+!!! IMPORTANT "Arduino IDE is no longer supported"
+
+    The **Arduino IDE** cannot be used to install the **EX-CommandStation** software from version 5.9.
 
 ## Coding Style Guidelines
 
