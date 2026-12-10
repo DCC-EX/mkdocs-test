@@ -24,7 +24,7 @@ Links to sections on the same page should just use the permalink section heading
 
     When typing a link in VSCode, the intellisense dropdown will help you complete the link by following the path from the current folder.
     
-    If you enter `[your title](#` as soon as you type ``#`` VSC will show you a list headings in the current document which you can select from.  This embeds the relative (#) link to the heading.
+    If you enter `[your title](#` as soon as you type ``#`` VSCode will show you a list headings in the current document which you can select from.  This embeds the relative (#) link to the heading.
 
     Note there is a bug in this process if the heading contains ` - ` (space dash space) VSC will show and allow you to select it as `---` (dash dash dash) but the real link will be a single `-` (dash). The problems does not appear till you build the site.
 

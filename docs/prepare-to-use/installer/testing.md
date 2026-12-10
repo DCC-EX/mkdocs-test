@@ -57,9 +57,9 @@ When clicking the ``Save and open log`` button, it will save the file, but also 
 
 There are several other serial monitors available that can be used for testing:
 
-- Built in to the EX-WebThrottle
+- Built in to the [EX-WebThrottle](../../products/ex-webthrottle/index.md)
 - Built in to JMRI or other train control software.
-- Built in to VSCode is you are using that as an IDE.
+- Built in to [VSCode](../../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) is you are using that as an IDE.
 - Built in to the Arduino IDE ***(Not recommended. Not supported from v5.9)***
 
 See [Serial Monitors](../../reference/tools/serial-monitor.md) for more information.

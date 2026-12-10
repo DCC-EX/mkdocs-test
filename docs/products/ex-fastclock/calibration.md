@@ -1,5 +1,7 @@
 # Calibration
 
+<!-- ==TODO== LOW - change the references on this page/section from the Arduino IDE to VSC/PIO -->
+
 The MCUFRIEND style shield used in this project is usually a cheap(ish) import from China.  These come with a variety of processor chips and various tolerances on the touch screen.  As such before use it is necessary to carry out a calibration routine.  The MCUFRIEND library contains a routine for this and a number ot test programs to test out the functionality of the TFT/Touch screen.
 
 To carry out the calibration please carry out the following steps:
@@ -21,5 +23,3 @@ As requested - using a stylus press the crosses displayed in the squares in turn
 ![Fig 4](../../_static/images/ex-fastclock/FIG4.png)
 
 Cut/Copy the two lines indicated in Fig 3. and paste them into the appropriate space in the config.h file from the EX-Fast_Clock code.
-
-

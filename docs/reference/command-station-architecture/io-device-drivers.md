@@ -2,7 +2,7 @@
 
 <!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE after v5.9-->
 
-The DCC-EX controller has always had built-in support for turnout control, output control and input sensors attached to the Arduino pins.  However, you may outgrow the built-in capabilities and want to access more output pins than the Arduino has available. Or you may wish to attach servos to the controller for turnout control or for animating a layout component, such as the doors to an engine shed.  
+The **EX-CommandStation** has always had built-in support for turnout/point control, output control and input sensors attached to the Arduino pins.  However, you may outgrow the built-in capabilities and want to access more output pins than the Arduino has available. Or you may wish to attach servos to the controller for turnout control or for animating a layout component, such as the doors to an engine shed.  
 
 **EX-CommandStation**, as of version 3.2.0, provides support for a wider set of input and output devices than previous versions.  This is thanks to a piece of software called the **HAL** or **H**\ardware **A**\bstraction **L**\ayer. The HAL provides support for a range of different input and output modules through drivers that are supplied with *DCC-EX**.
 In addition, its simple interface allows engineers and tinkerers to add new plug-in device support to **EX-CommandStation** without having to change a line of the core application code.  
@@ -173,7 +173,7 @@ list of files in the Arduino IDE.
 
 ## Adding A New Device Configuration File
 
-This will need to be done in the ==TODO== LOW -  :doc:`Arduino-IDE </ex-commandstation/advanced-setup/installation-options/arduino-ide>`, so first make sure you have followed these steps to load up the |Arduino IDE|.
+This will need to be done in the ==TODO== LOW -  :doc:`Arduino-IDE </ex-commandstation/advanced-setup/installation-options/arduino-ide>`, so first make sure you have followed these steps to load up the Arduino IDE.
 
 ### Create a new tab
 
@@ -315,5 +315,3 @@ SERVO(1001,20,Instant)        // Set volume level to 20
 ```
 
 Note: As per the standard SERVO commands, the last parameter is the name of a servo profile, not a number.
-
-
