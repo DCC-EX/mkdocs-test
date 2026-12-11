@@ -207,7 +207,7 @@ If you aren't using boosters or don't have isolated track sections/blocks, then 
 
 ## Why is Phase Important?
 
-The short answer is that if one block is out of phase with another and your loco bridges the gap, you will have a dangerous short circuit! Let's look at this situation in a bit more detail for the Engineers.
+The short answer is that if one block is out of phase with another and your loco bridges the gap, you will have a dangerous short circuit! Let's look at this situation in a bit more detail for the advanced technical users.
 
 The DCC Signal energises one track with a short voltage pulse (58us) for a "1" and a long one (116us)
 for a "0". It then immediately switches and does the same thing on the other track. The "pulse train" looks a bit like this and is the way most people first "see" the DCC Waveform:

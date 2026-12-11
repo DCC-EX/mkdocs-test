@@ -49,7 +49,7 @@ servo mounting bracket, were 3d-printed on a Creality Ender-3 printer.
 ![Servo mount to operate a Semaphore Signal](../../../_static/images/i2c-devices/SemaphoreSignal.jpg){Width="400px"}
 <br/>Servo mount to operate a Semaphore Signal
 
-## Technical Discussion for Engineers
+## Technical Discussion for Advanced Users
 
 There are three types of servos, standard or "Positional Rotation", "Continuous Rotation" and "Linear"
 

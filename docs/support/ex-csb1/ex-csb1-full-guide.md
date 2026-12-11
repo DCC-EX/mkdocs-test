@@ -307,7 +307,7 @@ The **EX‑CommandStation** uses a loco (cab) address to control and drive a dis
 
 As opposed to DCC which controls many locos on a DCC district directly through the individual DCC Address assigned to the decoder inside the loco.
 
-The visual effect to a Engineer is that he can have one throttle controlling both DC and DCC locos from the actual road number that appears on the side of the loco. DC loco# 667 running on a separate DC district/track assigned 667, versus a DCC loco# 1225 running on a separate DCC Main line track with many other locos.
+The visual effect to a user is that he can have one throttle controlling both DC and DCC locos from the actual road number that appears on the side of the loco. DC loco# 667 running on a separate DC district/track assigned 667, versus a DCC loco# 1225 running on a separate DCC Main line track with many other locos.
 
 Use **TrackManager** to Set Outputs to DCC or DC Operation
 The **EX‑CommandStation/Booster One Express** is set to operate in DCC mode by default.
