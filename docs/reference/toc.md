@@ -98,8 +98,8 @@ li:not(.md-nav__item, .md-tabs__item) a {
         - [Managing Your Config files - Saving and Reusing <small>(<br/>Manage Config files<small><small> <br/>Saving&nbsp;&amp;&nbsp;Restoring</small></small>)</small>](../prepare-to-use/installer/manage-config-files.md)
         - [Advanced Users - VSCode/PlatformIO <small>(<br/>Advanced Users - VSC/PlatformIO)</small>](../prepare-to-use/installer/platformio.md)
     - **<br/>Install the Software <br/><small><small>(VSCode &amp; PIO - Advanced users only!)</small></small>**
-        - [Installing the Software with VSCode and PlatformIO <small>(Installing with VSC and PIO)</small>](../prepare-to-use/vscode-pio/index.md)
-        - [Installing the VSCode and PlatformIO Software <small>(Install the VSCode and PlatformIO Software)</small>](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md)
+        - [Installing the Software with VSCode and PlatformIO <small>(Installing with VSC &amp; PIO)</small>](../prepare-to-use/vscode-pio/index.md)
+        - [Installing the VSCode and PlatformIO Software <small>(Install VSCode &amp; PIO on Your PC)</small>](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md)
     - **<br/>Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>**
         - [Connecting to your layout <small>(Connecting to Your Layout<small><small> (Physical&nbsp;Connection)</small></small>)</small>](../prepare-to-use/connecting/index.md)
         - [Connecting the EX-CSB1 to Your Layout <small>(Connecting an EX-CSB1)</small>](../prepare-to-use/connecting/connecting-ex-csb1.md)
@@ -245,15 +245,17 @@ li:not(.md-nav__item, .md-tabs__item) a {
         - [TrackManager](../enhance/trackmanager/index.md)
         - [EX-CSB1 in DCC Booster Mode <small>(DCC Booster Mode <small><small>(EX-CSB1)</small></small>)</small>](../enhance/trackmanager/booster.md)
     - [Running a Legacy DC layout <small>(Running a DC layout)</small>](../enhance/dc-running.md)
+    - [Connecting to Third Party Apps <small>(<br/>Third Party Apps<br/><small><small>(JMRI, iTrains, etc.)</small></small>)</small>](../enhance/third-party.md)
 - **Support**
     - [Frequently Answered Questions  (FAQ) <small>(Frequently Answered Questions)</small>](../support/faq.md)
     - [Help and Support <small>(Getting Support)</small>](../support/support.md)
     - [The **DCC-EX** Discord Server <small>(Discord)</small>](../support/discord.md)
-    - [Raising GitHub Issues <small>(Github<br/>)</small>](../support/github.md)
+    - [Raising GitHub Issues <small>(Github<br/><br>)</small>](../support/github.md)
     - **EX-CSB1 Guides**
         - [EX-CSB1 Extended Quick Setup Guide <small>(Quick Setup Guide)</small>](../support/ex-csb1/ex-csb1-extended-guide.md)
         - [EX‑CommandStation/Booster One Express - Full Technical Manual <small>(Technical Manual)</small>](../support/ex-csb1/ex-csb1-full-guide.md)
-    - [Articles and Videos <small>(<br/>Articles &amp; Videos)</small>](../support/articles-and-videos.md)
+    - [Third Party Support <small>(<br>Third Party Products<br/><br>)</small>](../support/third-party-support.md)
+    - [Articles and Videos <small>(Articles &amp; Videos)</small>](../support/articles-and-videos.md)
 - **Reference**
     - [Full Site Table of Contents <small>(Table of Contents)</small>](toc.md)
     - [Glossary of Terms](glossary.md)

@@ -99,7 +99,7 @@ Total medium priority TODO matches: 42
 
 ## Low priority TODOs
 
-Total low priority TODO matches: 139
+Total low priority TODO matches: 140
 
 | File | Line | Line text |
 | --- | ---: | --- |
@@ -235,6 +235,7 @@ Total low priority TODO matches: 139
 | [docs/products/ex-turntable/assembly.md](../products/ex-turntable/assembly.md) | 3 | &lt;!-- ==TODO== LOW - change the references on this page from the Arduino IDE to VSC/PIO --&gt; |
 | [docs/products/ex-turntable/configure.md](../products/ex-turntable/configure.md) | 3 | &lt;!-- ==TODO== LOW - check the current version number of EX-Turntable and adjust the version notes on this page as needed --&gt; |
 | [docs/products/ex-turntable/ex-tt-troubleshooting.md](../products/ex-turntable/ex-tt-troubleshooting.md) | 7 | &lt;!-- ==TODO== LOW - Frequently Asked Questions --&gt; |
+| [docs/products/ex-webthrottle/ex-webthrottle.md](../products/ex-webthrottle/ex-webthrottle.md) | 259 | ==TODO== LOW - Install EX-Installer as an App |
 | [docs/prepare-to-use/connecting/connecting-diy.md](../prepare-to-use/connecting/connecting-diy.md) | 61 | ==TODO== LOW - physically connecting DIY EX-CS to a layout - Other Motor Shields |
 | [docs/prepare-to-use/connecting/index.md](../prepare-to-use/connecting/index.md) | 14 | If you plan to run DC trains rather than the default of DCC, there are other considerations. Refer to ==TODO== LOW DC page for more information. |
 | [docs/prepare-to-use/installer/install-ex-ioexpander.md](../prepare-to-use/installer/install-ex-ioexpander.md) | 3 | ==TODO== LOW - complete EX-Installer EX-IOExpander page needed |
