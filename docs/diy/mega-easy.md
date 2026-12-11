@@ -5,6 +5,11 @@
 
 **DO NOT USE ANY OTHER SHIELD TYPE WITHOUT FIRST CHECKING OUR DETAILED INSTRUCTIONS FOR THAT SHIELD.**
 
+!!! note "Versions from 5.9 cannot be installed"
+
+     **EX-CommandStation** from version 5.9 cannot be installed on an Arduino Mega.  
+     Version 5.6.x are the last version that will work reliably on the Arduino Mega.  This version will continue to be supported and receive bug fixes as needed, but the Arduino Mega will not receive any new features.
+
 ## What you need
 
 To build a basic DIY **EX-CommandStation** with an **EX-MotorShield8874** in easy steps you will need:

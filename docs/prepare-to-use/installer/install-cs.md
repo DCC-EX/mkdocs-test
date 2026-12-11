@@ -1,6 +1,11 @@
 # Installing EX-CommandStation Software
 
-This assumes you have read and done the **EX-Installer** installation, know how to execute it and have done the [CLI download and optional ESP32 steps](first-run.md) to make sure you have the necessary build processor and run time libraries for your **EX-CommandStation**.
+!!! note inline end "Versions from 5.9 are not supported"
+
+     **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
+     *The current production version, 5.6.x, is still fully supported.*
+
+The instructions on this page assume you have read and done the **EX-Installer** installation, know how to execute it and have done the [CLI download and optional ESP32 steps](first-run.md) to make sure you have the necessary build processor and run time libraries for your **EX-CommandStation**.
 
 To proceed, click the Select your device button.
 
@@ -101,7 +106,7 @@ If you don't enable this, you will need to turn the track power with your contro
 
 ### Override Current Limit (Advanced)
 
-Do not select without Engineer level knowledge.  (==TODO== MEDIUM link to page explaining 'Override Current Limit')
+Do not select without advanced knowledge.  (==TODO== MEDIUM - link to page explaining 'Override Current Limit')
 
 ### Set Track Modes (Advanced)
 
