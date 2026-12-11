@@ -1,5 +1,9 @@
 # I2C (I<sup>2</sup>C) Servo and LED Module
 
+==TODO== HIGH - This needs to be merged with connecting-servo-turnout
+
+==TODO== URGENT - This needs warnings related to the 5v on the EX-CSB1 and ESP32 etc.
+
 To connect a servo module to **EX-CommandStation**, you first need to get a module, based on the PCA9685 chip.
 
 ![PCA9685 Servo Module](../../../_static/images/i2c-devices/pca9685.png){ width="400px"}
