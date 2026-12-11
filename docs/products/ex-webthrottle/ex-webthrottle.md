@@ -191,7 +191,7 @@ When interacting with the **DCC-EX** team for support, you will likely be asked 
 
 The bottom section of the throttle page of **EX-WebThrottle** is the console log.
 
-Simple click the `Copy`` button and paste the contents in the [Discord](/support/discord.md) or a text file to be sent to the developers.
+Simple click the ``Copy`` button and paste the contents in the [Discord](/support/discord.md) or a text file to be sent to the developers.
 
 ==TODO== MEDIUM - This needs to be expanded.
 
@@ -256,4 +256,4 @@ The **Settings page** allows you to manage aspects of the **EX-CommandStation** 
 
 * Install as an App
 
-
+==TODO== LOW - Install EX-Installer as an App
