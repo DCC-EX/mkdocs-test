@@ -19,5 +19,5 @@ See these pages for additional information on how to run setup the app to run. (
 
 !!! IMPORTANT "Versions from 5.9 are not supported"
 
-     **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9.  
-     *The current production version, 5.6.x, is still fully supported.*
+    The current version of **EX-Installer** cannot be used to install the **EX-CommandStation** software from version 5.9. A new version is currently being developed to resolve this issue.  
+    *The current production version, 5.6.x, is still fully supported.*

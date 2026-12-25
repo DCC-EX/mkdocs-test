@@ -11,7 +11,7 @@ There are a limited number of suitable motor or WiFi shields available and each 
 !!! note "Versions from 5.9 cannot be installed"
 
      **EX-CommandStation** from version 5.9 cannot be installed on an Arduino Mega.  
-     Version 5.6.x are the last version that will work reliably on the Arduino Mega.  This version will continue to be supported and receive bug fixes as needed, but the Arduino Mega will not receive any new features.
+     Version 5.6.x are the last version that will work reliably on the Arduino Mega.  Those versions will continue to be supported and receive bug fixes as needed, but the Arduino Mega will not receive any new features.
 
 !!! Note "Arduino UNO no longer supported"
 

@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# ACEBOTT + EX8874
+# ACEBOTT + EX-8874
 
 !!! note "ACEBOTT Beta Testing"
 
@@ -35,9 +35,18 @@ hide:
 - The preferable work-around to the incorrect 5V pin is to modify the EX8874, using the **3V3 IOREF Override** solder pad on the EX8874. If voltage is not correct, the ADC inputs will receive up to 5V when the IOREF pin is 5V.
 - When using the 3V3 IOREF Override, bend the IOREF pin or confirm that the trace connecting the pin is completely cut.
 
+## Missing 0.15V ADC range of the ESP32
+
+While you will be able to drive locos without difficulties With the ACEBOTT board + **EX-8874** motor driver, you may have difficulties reading CVs on many decoders.  This is due to the missing 0.15V ADC range of the ESP32.
+
+To overcome this you may need to add a 47k resistor from A1 of the ESP32 to 3V3.
+
+In the case of the ACEBOTT board, with a single **EX-8874** and the PROG track on Port B, this equates to `GPIO 33`. (Or `GPIO 32` if your PROG track is on Port A.)  
+Note: These are the 'sense' pins.
+
 ---
 
-## One EX8874
+## One EX-8874
 
 - ACEBOTT ESP32 motor defines are not included in MotorDrivers.h
 - Do not edit MotorDrivers.h; a custom motor define should be added in config.h
@@ -50,20 +59,25 @@ hide:
   #define MOTOR_SHIELD_TYPE EX8874_ACEBOTT_ESP32
 ```
 
-- When one EX8874 motor shield is used with ACEBOTT ESP32 Max v1.0, the default EX8874 pins are used.
+- When one EX-8874 motor shield is used with ACEBOTT ESP32 Max v1.0, the default EX-8874 pins are used.
 
-&nbsp; &nbsp; &nbsp; &nbsp;![ACEBOTT table](../../../_static/images/esp32/acebott-ex8874-x1b.png){ width=80% }
+<!-- &nbsp; &nbsp; &nbsp; &nbsp;![ACEBOTT table](../../../_static/images/esp32/acebott-ex8874-x1b.png){ width=80% } -->
 
-### Single EX8874 Checklist
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/>Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|A|32 pA0|26 p3|16 p12|19 p9|36 pA4|Default EX-8874 pins|
+|B|33 pA1|17 p11|5 p13|23 p8|39 pA5||
 
-- [ ] Cover the barrel connector on ACEBOTT ESP32, as VIN power will be provided by EX8874
+### Single EX-8874 Checklist
+
+- [ ] Cover the barrel connector on ACEBOTT ESP32, as VIN power will be provided by EX-8874
 - [ ] IOREF Override set to 3v3
 - [ ] Confirm that IOREF pin is bent or trace is cut
 - [ ] Add the custom motor define - 4 lines in config.h
 
 ---
 
-## Stacked EX8874
+## Stacked EX-8874
 
 - Reminder: No modifications are needed when installing EX8874 for 4 track outputs on EX-CSB1.
 - **IOREF:** The IOREF override is also needed for the top shield.
@@ -73,7 +87,21 @@ hide:
     a. use of solder pad for 8 alternate pins
     b. for Fault pins, bend A4 and A5 pins and jumper to the GPIO headers
 
-&nbsp; &nbsp; &nbsp; &nbsp;![ACEBOTT table](../../../_static/images/esp32/acebott-ex8874-x2b.png){ width=80% }
+<!-- &nbsp; &nbsp; &nbsp; &nbsp;![ACEBOTT table](../../../_static/images/esp32/acebott-ex8874-x2b.png){ width=80% } -->
+
+### First EX-8874
+
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/>Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|A|32 pA0|26 p3|16 p12|19 p9|36 pA4|Default pins|
+|B|33 pA1|17 p11|5 p13|23 p8|39 pA5||
+
+### Second EX-8874
+
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/><span style="color:red">Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-------------:|
+|C|34 pA2|27 p2|18 p10|12 p7|<span style="color:red">2 </span><span style="color:red">pA4</span>|use alternates for 8 pins|
+|D|35 pA3|14 p5|25 p4|13 p6|<span style="color:red">4 </span><span style="color:red">pA5</span>|<span style="color:red">Bend</span> & <span style="color:red">jumper</span>. odd Jumpers|
 
 - A custom motor define will be needed in config.h
 
@@ -86,14 +114,28 @@ hide:
   #define MOTOR_SHIELD_TYPE EX8874X2_ACEBOTT_ESP32
 ```
 
-### Stacked EX8874 Checklist
+### Stacked EX-8874 Checklist
 
-- [ ] Cover the barrel connector on WeMos R1 D32, as VIN power will be provided by one EX8874
-- [ ] IOREF Override set to 3v3 on both EX8874 boards
+- [ ] Cover the barrel connector on WeMos R1 D32, as VIN power will be provided by one EX-8874
+- [ ] IOREF Override set to 3v3 on both EX-8874 boards
 - [ ] Confirm that IOREF pin is bent or trace is cut
-- [ ] VIN trace cut and regulator disabled on top EX8874
+- [ ] VIN trace cut and regulator disabled on top EX-8874
 - [ ] Alternate pins enabled via solder pads
 - [ ] Jumpers added for GPIO 2 and 4
 - [ ] Add the custom motor define - 6 lines in config.h
+- [ ] If a PROG track is required, 47k resistor has been added.
 
-<!-- ==TODO== LOW - Stacked EX8874 Checklist. Why is this a TODO? -->
+<!-- ==TODO== LOW - Stacked EX-8874 Checklist. Why is this a TODO? -->
+
+<style>
+.md-typeset table td,
+.md-typeset table th {
+    font-size: smaller !important;
+    padding-top: 6px !important;
+    padding-bottom: 6px !important;
+    padding-left: 2px !important;
+    padding-right: 2px !important;
+    line-height: 110% !important;
+    font-family: 'Roboto Condensed', sans-serif !important;
+ }
+</style>
