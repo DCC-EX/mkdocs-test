@@ -66,10 +66,15 @@ We've compiled this simple summary table to help with this:
 | Type / Brand | Recommended | Supported | Level | Shield[^9] | HAL/I2C | EEPROM | EX-RAIL<br/>Support | Track Manager<br/>Support | D C<br/>Sup-<br/>port | WiFi | WiFi no.<br/> Connections[^6] | Comments / Notes |
 | -- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :-- |
 | [EX-CSB1](../../products/ex-csb1/index.md) | Yes | Yes | Easy | Mega | Yes | No | Yes | Yes | Yes | Yes | ~11 | This is our stable, well supported platform |
-| [ESP32-WROOM](./esp32/esp32-acebott.md) | Yes | Yes | Complex | UNO | Yes [^4] | No | Yes | Yes | Yes [^2] | Yes | ~11 | Inexpensive and includes both WiFi and Bluetooth connectivity, limited in I/O pins. Most require hardware modifications to work. |
+| [ESP32-WROOM](./esp32/index.md) | Yes | Yes | Complex | UNO | Yes [^4] | No | Yes | Yes | Yes [^2] | Yes | ~11 | Inexpensive and includes both WiFi and Bluetooth connectivity, limited in I/O pins. Most require hardware modifications to work. |
 | [STM32 Nucleo](./nucleo/nucleo-drivers.md) | Yes | Yes | Complex | UNO | Yes | No | Yes | Yes | Yes [^2] [^3] | Yes [^1] [^3] | 4 | Lots of memory and 32 bit architecture, still in the convenient Uno form factor but with more I/O pins |
-| Arduino [Mega2560](../../diy/mega-easy.md) | Yes | Yes | Intermediate | UNO | Yes | Yes | Yes | Yes | Yes [^2] | yes [^1] | 4 | Stable, supported platform[^10] |
-| Arduino [Mega+WiFi](https://dcc-ex.com/legacy-docs/reference/hardware/microcontrollers/wifi-mega.html) | No [^5] | Yes | Intermediate | Mega | Yes | Yes | Yes | Yes | Yes [^2] | Yes | 4 | Stable, supported platform[^10], but with WiFi on board, but beware quality issues |
+| Arduino [Mega2560](../../diy/mega-easy.md) | Yes | Yes[^10] | Intermediate | UNO | Yes | Yes | Yes | Yes | Yes [^2] | yes [^1] | 4 | Stable, supported platform[^10] |
+| Arduino [Mega+WiFi](https://dcc-ex.com/legacy-docs/reference/hardware/microcontrollers/wifi-mega.html) | No [^5] | Yes[^10] | Intermediate | Mega | Yes | Yes | Yes | Yes | Yes [^2] | Yes | 4 | Stable, supported platform[^10], but with WiFi on board, but beware quality issues |
+
+!!! NOTE "Arduino Mega and Mega+WiFi"
+
+     **EX-CommandStation** from version 5.9 cannot be installed on an Arduino Mega.  
+     Version 5.6.x are the last version that will work reliably on the Arduino Mega.  Those versions will continue to be supported and receive bug fixes as needed, but the Arduino Mega will not receive any new features.
 
 [^1]: Requires an additional [WiFi shield](../hardware/wifi-boards/index.md)
 [^2]: Requires a supported motor driver that supports [TrackManager](../../enhance/trackmanager/index.md)
@@ -88,23 +93,23 @@ Right now, however, we have a good selection of microcontrollers with the Mega25
 
 Note the Arduino Giga and Arduino Uno R4 are still not on our roadmap and probably will never be.
 
-## Notes on 3v3 vs 5V microcontrollers
+## Notes on 3.3V vs 5V microcontrollers
 
 It's important to note that the newer generations of microcontrollers almost always operate at 3.3 volts rather than 5 volts.
 
 ### Digital IO
 
-For some, like the STM32F4xx range, this is largely a non-issue as many of their digital I/O pins are designed to be 5V tolerant, meaning your existing digital sensors, serial devices, and I2C devices running at 5V are expected to be compatible. Outputs may need further consideration though, as while a "high" signal at 3v3 will trigger most 5V input logic devices, in some rare instances it can potentially not provide a high enough voltage. Using level shifters for digital outputs will resolve these issues, and if you want an extra layer of caution, you can use level shifters for the digital inputs as well.
+For some, like the STM32F4xx range, this is largely a non-issue as many of their digital I/O pins are designed to be 5V tolerant, meaning your existing digital sensors, serial devices, and I2C devices running at 5V are expected to be compatible. Outputs may need further consideration though, as while a "high" signal at 3.3V will trigger most 5V input logic devices, in some rare instances it can potentially not provide a high enough voltage. Using level shifters for digital outputs will resolve these issues, and if you want an extra layer of caution, you can use level shifters for the digital inputs as well.
 
-For others that are not 5V tolerant, such as the ESP32, connecting accessories with 5V outputs to the ESP32's input **will** cause damage to the microcontroller. Therefore, for ESP32 and similar 3v3-only microcontrollers digital input level shifters is **mandatory**. For digital outputs from 3v3 microcontrollers you may find most accessories with 5V inputs will accept 3v3 as a correct "logic 1".
+For others that are not 5V tolerant, such as the ESP32, connecting accessories with 5V outputs to the ESP32's input **will** cause damage to the microcontroller. Therefore, for ESP32 and similar 3.3V-only microcontrollers digital input level shifters is **mandatory**. For digital outputs from 3.3V microcontrollers you may find most accessories with 5V inputs will accept 3.3V as a correct "logic 1".
 
 ### Analog IO
 
-However, **ALL** 3v3 microcontrollers require analog inputs to be restricted to no more than 3.3V. This means only some Motor Driver boards are compatible unmodified with 3v3 microcontrollers to read output current. For the moment we recommend the genuine Ardiuno Motor Driver R3, and only the R3 version of it. Motor Drivers such as the Deek Robot can be modified readily enough. We will document this, but in the meantime ask on the Discord server.
+However, **ALL** 3.3V microcontrollers require analog inputs to be restricted to no more than 3.3V. This means only some Motor Driver boards are compatible unmodified with 3.3V microcontrollers to read output current. For the moment we recommend the genuine Arduino Motor Driver R3, and only the R3 version of it. Motor Drivers such as the Deek Robot can be modified readily enough. We will document this, but in the meantime ask on the Discord server.
 
-!!! note "Some devices are already 3v3v"
+!!! note "Some devices are already 3.3v"
 
-    Some devices such as the ESP01 WiFi board and HC05/06 Bluetooth boards are already 3v3 devices, so if you have set these up with level shifters, the level shifters will no longer be required when using 3v3 microcontrollers.
+    Some devices such as the ESP01 WiFi board and HC05/06 Bluetooth boards are already 3.3V devices, so if you have set these up with level shifters, the level shifters will no longer be required when using 3.3V microcontrollers.
 
 ## Boards for which support has been discontinued
 

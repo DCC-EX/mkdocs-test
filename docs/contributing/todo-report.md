@@ -20,19 +20,21 @@ Scanned roots: `C:\Users\akers\OneDrive\github\github_doco\mkdocs-test\docs`, `C
 
 ## Urgent TODOs
 
-Total urgent TODO matches: 5
+Total urgent TODO matches: 7
 
 | File | Line | Line text |
 | --- | ---: | --- |
 | [docs/enhance/rosters.md](../enhance/rosters.md) | 44 | ==TODO== URGENT - needs detailed instructions for Roster Editing with a Web Browser. |
 | [docs/reference/tools/serial-monitor.md](../reference/tools/serial-monitor.md) | 47 | ==TODO== URGENT - Add section for VSC/PIO as it will not be possible to compile with the Arduino IDE after v5.9 |
-| [docs/prepare-to-use/vscode-pio/index.md](../prepare-to-use/vscode-pio/index.md) | 5 | ==TODO== URGENT - Page for Installing EX-CommandStation using VSCode and PlatformIO. Needs screenshots and a lot more detail. |
+| [docs/prepare-to-use/vscode-pio/index.md](../prepare-to-use/vscode-pio/index.md) | 3 | &lt;!-- ==TODO== URGENT - Page for Installing EX-CommandStation using VSCode and PlatformIO. Needs screenshots and a lot more detail. --&gt; |
 | [docs/prepare-to-use/vscode-pio/installing-vsc-and-pio.md](../prepare-to-use/vscode-pio/installing-vsc-and-pio.md) | 5 | ==TODO== URGENT - Page for Installing the VSCode and PlatformIO Software on your PC.  Needed screenshots. |
 | [docs/news/articles/20261021b.md](../news/articles/20261021b.md) | 17 | ==TODO== URGENT - New in Version 6.0 new article. Plus change the date and file name of this file. Plus link in main.py needs to be changed to the new file name. |
+| [docs/enhance/accessories/connecting-servo-turnout.md](../enhance/accessories/connecting-servo-turnout.md) | 5 | ==TODO== URGENT - This needs warnings related to the 5v on the EX-CSB1 and ESP32 etc. |
+| [docs/enhance/accessories/i2c/i2c-servo-led-modules.md](../enhance/accessories/i2c/i2c-servo-led-modules.md) | 5 | ==TODO== URGENT - This needs warnings related to the 5v on the EX-CSB1 and ESP32 etc. |
 
 ## High Priority TODOs
 
-Total high priority TODO matches: 11
+Total high priority TODO matches: 12
 
 | File | Line | Line text |
 | --- | ---: | --- |
@@ -46,11 +48,12 @@ Total high priority TODO matches: 11
 | [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 26 | ==TODO== HIGH - Adding to your myAutomation.h in [VSC/PIO](../../prepare-to-use/vscode-pio/index.md) |
 | [docs/enhance/exrail/exrail-startup-configuration.md](../enhance/exrail/exrail-startup-configuration.md) | 32 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9--&gt; |
 | [docs/enhance/exrail/cookbooks/big-picture/stage2.md](../enhance/exrail/cookbooks/big-picture/stage2.md) | 115 | &lt;!-- ==TODO== HIGH - change the references on this page/section from the Arduino IDE to VSC/PIO as it will not be possible to compile with the IDE from v5.9--&gt; |
+| [docs/enhance/accessories/i2c/i2c-servo-led-modules.md](../enhance/accessories/i2c/i2c-servo-led-modules.md) | 3 | ==TODO== HIGH - This needs to be merged with connecting-servo-turnout |
 | snippets/use/connect-and-use-a-wifi-throttle.md | 3 | &lt;!-- ==TODO== need to include an iOS app instructions --&gt; |
 
 ## Medium priority TODOs
 
-Total medium priority TODO matches: 42
+Total medium priority TODO matches: 41
 
 | File | Line | Line text |
 | --- | ---: | --- |
@@ -83,7 +86,6 @@ Total medium priority TODO matches: 42
 | [docs/prepare-to-use/connecting/connecting-diy.md](../prepare-to-use/connecting/connecting-diy.md) | 19 | &lt;!-- ==TODO== MEDIUM - This section could be improved. Physically connecting DIY EX-CS to a layout - EX8874 --&gt; |
 | [docs/prepare-to-use/connecting/connecting-diy.md](../prepare-to-use/connecting/connecting-diy.md) | 32 | &lt;!-- ==TODO== MEDIUM - This section could be improved. Physically connecting DIY EX-CS to a layout - Standard Arduino Motor Shield --&gt; |
 | [docs/prepare-to-use/connecting/connecting-ex-csb1.md](../prepare-to-use/connecting/connecting-ex-csb1.md) | 3 | &lt;!-- ==TODO== MEDIUM - this page needs to be expanded --&gt; |
-| [docs/prepare-to-use/installer/install-cs.md](../prepare-to-use/installer/install-cs.md) | 104 | Do not select without Engineer level knowledge.  (==TODO== MEDIUM link to page explaining &#x27;Override Current Limit&#x27;) |
 | [docs/prepare-to-use/installer/download/download-linux.md](../prepare-to-use/installer/download/download-linux.md) | 7 | &lt;!-- ==TODO== MEDIUM - Download and install on Linux - Add screenshots --&gt; |
 | [docs/enhance/accessories/solenoid-turnouts.md](../enhance/accessories/solenoid-turnouts.md) | 103 | ==TODO== MEDIUM - Add CDU info |
 | [docs/enhance/exrail/exrail-objects-introduction.md](../enhance/exrail/exrail-objects-introduction.md) | 209 | ==TODO== MEDIUM - Add a diagram for the EX-CSB1 to a PCA9685 |
@@ -224,8 +226,8 @@ Total low priority TODO matches: 140
 | [docs/reference/tools/diagnostic-tools.md](../reference/tools/diagnostic-tools.md) | 5 | ==TODO== LOW - Work in Progress. More detail and pictures |
 | [docs/reference/tools/diagnostic-tools.md](../reference/tools/diagnostic-tools.md) | 47 | ==TODO== LOW - Wiring and more info goes here |
 | [docs/reference/tools/diagnostic-tools.md](../reference/tools/diagnostic-tools.md) | 93 | ==TODO== LOW - add info on wiring and sketches here |
-| [docs/reference/microcontrollers/esp32/esp32-acebott.md](../reference/microcontrollers/esp32/esp32-acebott.md) | 99 | &lt;!-- ==TODO== LOW - Stacked EX8874 Checklist. Why is this a TODO? --&gt; |
-| [docs/reference/microcontrollers/esp32/esp32-ex8874.md](../reference/microcontrollers/esp32/esp32-ex8874.md) | 110 | &lt;!-- ==TODO== LOW - Stacked EX8874 Checklist. Why is this a TODO? --&gt; |
+| [docs/reference/microcontrollers/esp32/esp32-acebott.md](../reference/microcontrollers/esp32/esp32-acebott.md) | 128 | &lt;!-- ==TODO== LOW - Stacked EX-8874 Checklist. Why is this a TODO? --&gt; |
+| [docs/reference/microcontrollers/esp32/esp32-ex8874.md](../reference/microcontrollers/esp32/esp32-ex8874.md) | 120 | &lt;!-- ==TODO== LOW - Stacked EX-8874 Checklist. Why is this a TODO? --&gt; |
 | [docs/reference/hardware/bluetooth-devices/index.md](../reference/hardware/bluetooth-devices/index.md) | 3 | ==TODO== LOW - Move the legacy pages |
 | [docs/reference/hardware/hal/index.md](../reference/hardware/hal/index.md) | 3 | ==TODO== LOW need a HAL intro page |
 | [docs/products/ex-dccinspector/index.md](../products/ex-dccinspector/index.md) | 6 | ==TODO== LOW - This page needs to be expanded |
