@@ -9,7 +9,7 @@ hide:
 
     Please note that the ACEBOTT board is currently in Beta testing, so this information may change at any time. If using this board, we highly recommend joining our [Discord server](/support/discord.md) and request access to the `#beta-testing` channel.
 
-![ACEBOTT ESP32](../../../_static/images/esp32/esp32-acebott.png){ width=40% align=right }
+![ACEBOTT ESP32](../../../_static/images/esp32/esp32-acebott.png){ width=200px align=right }
 
 ## ACEBOTT ESP32 Max v1.0
 
@@ -29,11 +29,17 @@ hide:
 ![ACEBOTT IOREF](../../../_static/images/esp32/esp32-acebott-ioref.png){ width=10% align=right }
 ![EX8874 IOREF](../../..//_static/images/esp32/ioref-override.png){ width=25% align=right }
 
-## IOREF voltage
+## Incorrect IOREF voltage
+
+The **EX-8874** requires IOREF voltage at 3.3V when used with ESP32 or other 3.3V microprocessors.
+
+<span style="color:red">**Warning:**</span> Without modification the ADC inputs and I2C pins will receive up to 5V when the IOREF pin is 5V which will damage the ESP32 board and likely destroy it. ***As such it is vital that the modifications below are made.***
 
 - The IOREF pin location has the 5V pin.  If the pin on the **EX-8874** is bent, the IOREF could be jumpered to 3V3 pin on the **EX-8874**.
 - The preferable work-around to the incorrect 5V pin is to modify the **EX-8874**, using the **3V3 IOREF Override** solder pad on the **EX-8874**. If voltage is not correct, the ADC inputs will receive up to 5V when the IOREF pin is 5V.
 - When using the 3V3 IOREF Override, bend the IOREF pin or confirm that the trace connecting the pin is completely cut.
+
+See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix.md) for details on how to correct the IOREF voltage for this board combination.
 
 ## Missing 0.15V ADC range of the ESP32
 

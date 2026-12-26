@@ -1,6 +1,7 @@
 nav:
   - Overview: index.md
-  - WeMos D1 R32 + EX8874: esp32-ex8874.md
-  - Acebott + EX8874: esp32-acebott.md
-  - Keyestudio + EX8874: esp32-keyestudio.md
+  - WeMos D1 R32 + EX-8874: esp32-ex8874.md
+  - Acebott + EX-8874: esp32-acebott.md
+  - Keyestudio + EX-8874: esp32-keyestudio.md
+  - <br/>EX-8874 Incorrect IOREF: ioref-incorrect-voltage-fix.md
   - ESP32 + L298 Shields: esp32-l298-shield.md

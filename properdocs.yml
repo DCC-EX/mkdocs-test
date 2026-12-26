@@ -98,7 +98,8 @@ plugins:
   - glightbox:
       auto_caption: true       # Tells the plugin to use the alt text as a caption
       caption_position: bottom # Optional: Can be bottom, top, left, or right
-  - git-revision-date-localized # Auto date each page from last Git commit
+  - git-revision-date-localized: # Auto date each page from last Git commit
+      enabled: !ENV [ENABLE_SLOW_PLUGINS, true]
   - awesome-nav # Enable awesome-nav plugin to support dynamic page structure
   - blog: # Enable built-in blog
       blog_dir: news
@@ -124,6 +125,7 @@ plugins:
         - DCCEXProtocol
         - EXRAIL
   - rss: # Enable RSS feed for the blog/DCC-EX News articles
+      enabled: !ENV [ENABLE_SLOW_PLUGINS, true] 
       match_path: "news/articles/.*"
       date_from_meta:
         as_creation: "date"
@@ -175,7 +177,8 @@ plugins:
         'reference/esp32/esp32-ex8874.md': 'reference/microcontrollers/esp32/esp32-ex8874.md'
         'reference/esp32/esp32-keyestudio.md': 'reference/microcontrollers/esp32/esp32-keyestudio.md'
         'reference/esp32/esp32-l298-shield.md': 'reference/microcontrollers/esp32/esp32-l298-shield.md'
-        'reference/esp32/ioref-incorrect-voltage-fix_not_in_nav.md': 'reference/microcontrollers/esp32/ioref-incorrect-voltage-fix_not_in_nav.md'
+        'reference/esp32/ioref-incorrect-voltage-fix_not_in_nav.md': 'reference/microcontrollers/esp32/ioref-incorrect-voltage-fix.md'
+        'reference/microcontrollers/esp32/ioref-incorrect-voltage-fix_not_in_nav.md': 'reference/microcontrollers/esp32/ioref-incorrect-voltage-fix.md'
 
         'reference/ex-csb1/csb1-errors-faq.md': 'reference/microcontrollers/ex-csb1/csb1-errors-faq.md'
         'reference/ex-csb1/csb1-technical.md': 'reference/microcontrollers/ex-csb1/csb1-technical.md'
