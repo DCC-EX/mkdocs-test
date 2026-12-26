@@ -10,8 +10,8 @@ hide:
 - Pin diagrams of Zio headers are edited to include Arduino style pin numbers.
   These are F429ZI/F439ZI; F446ZE and F413ZH are quite similar.  Refer to varaint files to confirm.
 
-&nbsp; &nbsp; &nbsp; &nbsp; ![EX8874 Nucleo-144 pins](/_static/images/nucleo/f429zi-left-cn8-cn9.jpg){: style="width: 80%"}  
-&nbsp; &nbsp; &nbsp; &nbsp; ![EX8874 Nucleo-144 pins](/_static/images/nucleo/f429zi-right-cn7-cn10.jpg){: style="width: 80%"}
+&nbsp; &nbsp; &nbsp; &nbsp; ![EX-8874 Nucleo-144 pins](/_static/images/nucleo/f429zi-left-cn8-cn9.jpg){: style="width: 80%"}  
+&nbsp; &nbsp; &nbsp; &nbsp; ![EX-8874 Nucleo-144 pins](/_static/images/nucleo/f429zi-right-cn7-cn10.jpg){: style="width: 80%"}
 
 - Links to st.com for each Nucleo-144 and the UM1974 pdf  
   [https://os.mbed.com/platforms/ST-Nucleo-F429ZI/](https://os.mbed.com/platforms/ST-Nucleo-F429ZI/)  
@@ -35,7 +35,7 @@ This is a prototype/development board - - almost plug-n-play, once the headers a
   [Nucleo-144 pin use table - pdf](../../../_static/images/nucleo/pin-use-table-f446ze-f429zi-20240402.pdf)
 
 - Add custom motor define in config.h
-  Example shows two EX8874 and two L298 motor shields
+  Example shows two **EX-8874** and two L298 motor shields
 
 ```cpp
   #define F439_4X2 F("F439_4X2"), \

@@ -40,7 +40,7 @@ Signal-1 pin provides direction in DC mode.
 
 The two signal pin method is used with some motor boards for DCC.  Those boards do not work for DC mode, unless logic gate circuitry is added.
 
-**EX-CSB1** and **EX8874** provide low side brake in both directions.
+**EX-CSB1** and **EX-8874** provide low side brake in both directions.
 
 ### Low side brake in both directions
 

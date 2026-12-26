@@ -19,7 +19,7 @@ I2C expansion modules provide accessory pins, but I2C wiring requires a lot of a
 ![ Qwiic ](/_static/images/i2c-devices/i2c-qwiic-wiring-pattern.png){ width=40% align="right" }
 
 - Qwiic a.k.a. STEMMA QT - connectors and wiring are designed for 3.3V.
-- When using a Mega:  the Qwiic connector on EX8874 the power pin is 3.3V, but the SDA SCL pins have pullups to 5V. For most cases, use the I2C headers on the EX8874 when using a Mega.
+- When using a Mega:  the Qwiic connector on **EX-8874** the power pin is 3.3V, but the SDA SCL pins have pullups to 5V. For most cases, use the I2C headers on the **EX-8874** when using a Mega.
 - Qwiic wiring pattern is used for the [Adafruit STEMMA QT / Qwiic connectors](https://learn.adafruit.com/introducing-adafruit-stemma-qt/technical-specs#stemma-4-pin-i2c-both-standard-and-stemma-qt-3035230) - and is different from the [NXP pattern *below*](#wiring-pattern-for-lower-capacitance).
 
 ## I2C wire length</strong>

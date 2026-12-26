@@ -2,7 +2,7 @@
 
 Links to download/view schematics, etc.
 
-- [EX-MotorShield8874 EX8874 ](https://github.com/DCC-EX/EX-MotorShield8874/blob/main/motor-shield.pdf)
+- [EX-MotorShield8874 EX-8874](https://github.com/DCC-EX/EX-MotorShield8874/blob/main/motor-shield.pdf)
 
 - [Arduino Motor Shield R3 L298P](https://docs.arduino.cc/resources/schematics/A000079-schematics.pdf)
 

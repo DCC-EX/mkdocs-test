@@ -30,8 +30,8 @@ ESP32-WROOM-32 was selected as the microprocessor for the **EX-CSB1**. Although 
 
 ## Known Working Boards
 
-- [WeMos D1 R32 + EX8874](../reference/microcontrollers/esp32/esp32-ex8874.md). Also described in the WeMos D1 R32/ESPDUINO-32 section below
-- [ACEBOTT ESP32 Max v1.0 + EX8874](../reference/microcontrollers/esp32/esp32-acebott.md)  This requires fewer hardware modifications than the WeMos D1 R32
+- [WeMos D1 R32 + EX-8874](../reference/microcontrollers/esp32/esp32-ex8874.md). Also described in the WeMos D1 R32/ESPDUINO-32 section below
+- [ACEBOTT ESP32 Max v1.0 + EX-8874](../reference/microcontrollers/esp32/esp32-acebott.md)  This requires fewer hardware modifications than the WeMos D1 R32
 - [Keyestudio IOT ESP32 PLUS Development Board + EX8874](../reference/microcontrollers/esp32/esp32-keyestudio.md)  This requires fewer hardware modifications than the WeMos D1 R32
 - [ESP32 + L298 Shields (Genuine Arduino R3)](../reference/microcontrollers/esp32/esp32-l298-shield.md)
 

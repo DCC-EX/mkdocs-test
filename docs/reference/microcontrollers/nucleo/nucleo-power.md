@@ -5,7 +5,7 @@ hide:
 
 # Nucleo - Power
 
-## VIN from EX8874
+## VIN from EX-8874
 
 - EX-MotorShield8874 provides VIN output, which can be used to power the Nucleo 64/144.
 
@@ -21,7 +21,7 @@ hide:
 
 - **Power connection sequence**: The correct sequence is power on the EX-MotorShield8874 barrel jack, then attach the USB cable according to the STMicroelectronics documentation.  
   <br>
-  &nbsp;  &nbsp; ![EX8874 Nucleo-144 pins](../../../_static/images/nucleo/vin-5v-power.jpg){: style="width: 90%"}  
+  &nbsp;  &nbsp; ![EX-8874 Nucleo-144 pins](../../../_static/images/nucleo/vin-5v-power.jpg){: style="width: 90%"}  
   <br>
 
 ## VIN voltage
@@ -36,7 +36,7 @@ hide:
 
 - USB can be used for power, but accessory power will be limited.
 
-- Caution:  If VIN jumper is not set to use USB - and - USB is connected prior to EX8874 being powered, expect enumeration issues and reduced power.
+- Caution:  If VIN jumper is not set to use USB - and - USB is connected prior to **EX-8874** being powered, expect enumeration issues and reduced power.
 
 - Refer to st.com user manuals  
   &nbsp;  &nbsp; [UM1974 Nucleo-144](https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf)  

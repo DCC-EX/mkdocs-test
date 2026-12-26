@@ -39,9 +39,23 @@ hide:
 - **Modifications to protect ADC inputs**
     - Connecting IOREF to 3V3 will enable the Schottky diodes which connect to the A2, A3 pins.
     - Voltage divider resistor circuit is used to reduce the voltage from the op-amp
-      ![Voltage divider resistors](../../../_static/images/esp32/voltage-divider-circuit.png){ width=90% }
+      <!-- ![Voltage divider resistors](../../../_static/images/esp32/voltage-divider-circuit.png){ width=90% } -->
+
+***LP298 & LP298 motor shields***  
+![Voltage divider resistors](../../../_static/images/esp32/voltage-divider-circuit-photo.png){ align=right width=400px }
+
+| Voltage Divider<br/>Resistors | Track A<br/>MAIN | Track B<br/>PROG |
+| --: | :--: | :--: |
+| 5K | A0 to A2 | A1 to A3 |
+| 20K | GND to A2 | GND to A3 |
+| 100K | | 3V3 to A3 |
+| | 
+| IOREF to 3V3 |
+
+
 
 ![L298 Resistor modification](../../../_static/images/esp32/l298-resistors.png){ width=300px }
+
 
 ---
 

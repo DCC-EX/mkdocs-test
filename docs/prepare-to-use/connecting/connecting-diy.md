@@ -16,7 +16,7 @@ How you connect your self built **EX-CommandStation** to your layout changes sli
 
 ## Connecting an EX-MotorShield8874
 
-<!-- ==TODO== MEDIUM - This section could be improved. Physically connecting DIY EX-CS to a layout - EX8874 -->
+<!-- ==TODO== MEDIUM - This section could be improved. Physically connecting DIY EX-CS to a layout - **EX-8874** -->
 
 The **EX-CommandStation** needs the minimum following connections to be able to run trains:
 

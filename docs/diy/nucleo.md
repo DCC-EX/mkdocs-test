@@ -18,7 +18,7 @@ Reasons to consider the supported Nucleo-F4 boards
   \- More pins than ESP32  
   \- More memory than Mega  
   \- F411RE could be used as EX-IOExpander  
-  \- Already have EX8874 and WiFi shield and/or want the smaller size
+  \- Already have **EX-8874** and WiFi shield and/or want the smaller size
 
 ## Nucleo-F4 boards supported
 

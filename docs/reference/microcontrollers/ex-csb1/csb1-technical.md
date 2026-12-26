@@ -19,5 +19,4 @@ hide:
 
 - other
 
-- Difference in current sensing vs EX8874
-
+- Difference in current sensing vs **EX-8874**

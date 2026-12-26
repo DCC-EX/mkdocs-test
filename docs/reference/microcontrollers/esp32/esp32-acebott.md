@@ -24,20 +24,20 @@ hide:
 - Fewer modifications may be required.
 - WiFi does not need the resistor.
 - Pin locations A0, A1 can be used for current sensing.
-- Default pins can be used on EX8874.
+- Default pins can be used on **EX-8874**.
 
 ![ACEBOTT IOREF](../../../_static/images/esp32/esp32-acebott-ioref.png){ width=10% align=right }
 ![EX8874 IOREF](../../..//_static/images/esp32/ioref-override.png){ width=25% align=right }
 
 ## IOREF voltage
 
-- The IOREF pin location has the 5V pin.  If the pin on the EX8874 is bent, the IOREF could be jumpered to 3V3 pin on the EX8874.
-- The preferable work-around to the incorrect 5V pin is to modify the EX8874, using the **3V3 IOREF Override** solder pad on the EX8874. If voltage is not correct, the ADC inputs will receive up to 5V when the IOREF pin is 5V.
+- The IOREF pin location has the 5V pin.  If the pin on the **EX-8874** is bent, the IOREF could be jumpered to 3V3 pin on the **EX-8874**.
+- The preferable work-around to the incorrect 5V pin is to modify the **EX-8874**, using the **3V3 IOREF Override** solder pad on the **EX-8874**. If voltage is not correct, the ADC inputs will receive up to 5V when the IOREF pin is 5V.
 - When using the 3V3 IOREF Override, bend the IOREF pin or confirm that the trace connecting the pin is completely cut.
 
 ## Missing 0.15V ADC range of the ESP32
 
-While you will be able to drive locos without difficulties With the ACEBOTT board + **EX-8874** motor driver, you may have difficulties reading CVs on many decoders.  This is due to the missing 0.15V ADC range of the ESP32.
+While you will be able to drive locos without difficulties With the ACEBOTT board + **EX-8874** motor driver, you may have difficulties reading CVs on *some* decoders.  This is due to the missing 0.15V ADC range of the ESP32.
 
 To overcome this you may need to add a 47k resistor from A1 of the ESP32 to 3V3.
 

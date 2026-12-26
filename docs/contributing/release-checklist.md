@@ -23,7 +23,7 @@ This is a list of to do items that will allow us to release this new documentati
 
 - Product pages for:
 
-    - [x] CommandStation (includes **EXRAIL** and TrackManager)
+    - [ ] CommandStation (includes **EXRAIL**, TrackManager and Nodes)
     - [x] **EX-CSB1**
     - [x] **EX-Motorshield8874**
     - [x] **EX-WiFiShield8266**
@@ -87,7 +87,7 @@ This is a list of to do items that will allow us to release this new documentati
 - Redirects for key items from the previous site, and QR codes on hardware devices
 
     - [x] **EX-CSB1** QR code
-    - [x] EX8874 QR code
+    - [x] **EX-8874** QR code
     - [x] show QR codes for Toolbox, and ED.
     - [ ] and any other recommended throttle apps.
 

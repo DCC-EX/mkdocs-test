@@ -42,7 +42,7 @@ See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix_not_in_nav.
 
 ## Missing 0.15V ADC range of the ESP32
 
-While you will be able to drive locos without difficulties With the KeyeStudio ESP32 board + **EX-8874** motor driver, you may have difficulties reading CVs on many decoders.  This is due to the missing 0.15V ADC range of the ESP32.
+While you will be able to drive locos without difficulties With the KeyeStudio ESP32 board + **EX-8874** motor driver, you may have difficulties reading CVs on *some* decoders.  This is due to the missing 0.15V ADC range of the ESP32.
 
 To overcome this you may need to add a 47k resistor from A1 of the ESP32 to 3V3.
 
