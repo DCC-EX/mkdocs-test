@@ -12852,15 +12852,15 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#notes-on-3v3-vs-5v-microcontrollers" class="md-nav__link">
+  <a href="#notes-on-33v-vs-5v-microcontrollers" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Notes on 3v3 vs 5V microcontrollers
+        Notes on 3.3V vs 5V microcontrollers
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Notes on 3v3 vs 5V microcontrollers">
+    <nav class="md-nav" aria-label="Notes on 3.3V vs 5V microcontrollers">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -13096,7 +13096,7 @@
 <td style="text-align: left;">This is our stable, well supported platform</td>
 </tr>
 <tr>
-<td><a href="esp32/esp32-acebott/">ESP32-WROOM</a></td>
+<td><a href="esp32/">ESP32-WROOM</a></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">Complex</td>
@@ -13128,7 +13128,7 @@
 <tr>
 <td>Arduino <a href="../../diy/mega-easy/">Mega2560</a></td>
 <td style="text-align: center;">Yes</td>
-<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">Yes<sup id="fnref3:10"><a class="footnote-ref" href="#fn:10">8</a></sup></td>
 <td style="text-align: center;">Intermediate</td>
 <td style="text-align: center;">UNO</td>
 <td style="text-align: center;">Yes</td>
@@ -13138,12 +13138,12 @@
 <td style="text-align: center;">Yes <sup id="fnref3:2"><a class="footnote-ref" href="#fn:2">2</a></sup></td>
 <td style="text-align: center;">yes <sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup></td>
 <td style="text-align: center;">4</td>
-<td style="text-align: left;">Stable, supported platform<sup id="fnref3:10"><a class="footnote-ref" href="#fn:10">8</a></sup></td>
+<td style="text-align: left;">Stable, supported platform<sup id="fnref4:10"><a class="footnote-ref" href="#fn:10">8</a></sup></td>
 </tr>
 <tr>
 <td>Arduino <a href="https://dcc-ex.com/legacy-docs/reference/hardware/microcontrollers/wifi-mega.html">Mega+WiFi</a></td>
 <td style="text-align: center;">No <sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup></td>
-<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">Yes<sup id="fnref5:10"><a class="footnote-ref" href="#fn:10">8</a></sup></td>
 <td style="text-align: center;">Intermediate</td>
 <td style="text-align: center;">Mega</td>
 <td style="text-align: center;">Yes</td>
@@ -13153,24 +13153,29 @@
 <td style="text-align: center;">Yes <sup id="fnref4:2"><a class="footnote-ref" href="#fn:2">2</a></sup></td>
 <td style="text-align: center;">Yes</td>
 <td style="text-align: center;">4</td>
-<td style="text-align: left;">Stable, supported platform<sup id="fnref4:10"><a class="footnote-ref" href="#fn:10">8</a></sup>, but with WiFi on board, but beware quality issues</td>
+<td style="text-align: left;">Stable, supported platform<sup id="fnref6:10"><a class="footnote-ref" href="#fn:10">8</a></sup>, but with WiFi on board, but beware quality issues</td>
 </tr>
 </tbody>
 </table>
+<div class="admonition note">
+<p class="admonition-title">Arduino Mega and Mega+WiFi</p>
+<p><strong>EX-CommandStation</strong> from version 5.9 cannot be installed on an Arduino Mega.<br>
+ Version 5.6.x are the last version that will work reliably on the Arduino Mega.  Those versions will continue to be supported and receive bug fixes as needed, but the Arduino Mega will not receive any new features.</p>
+</div>
 <h2 id="will-you-support-other-microcontrollers-in-the-future">Will you support other <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> in the future?<a class="headerlink" href="#will-you-support-other-microcontrollers-in-the-future" title="Permanent link">¶</a></h2>
 <p>New <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> are constantly being developed and released, and we continue to monitor those to see if they are beneficial for our users.</p>
 <p>Right now, however, we have a good selection of <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> with the Mega2560 and the newer generation ESP32 and STMicroelectronics Nucleo, so we're not looking to add more in the immediate future.</p>
 <p>Note the Arduino Giga and Arduino Uno R4 are still not on our roadmap and probably will never be.</p>
-<h2 id="notes-on-3v3-vs-5v-microcontrollers">Notes on 3v3 vs 5V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr><a class="headerlink" href="#notes-on-3v3-vs-5v-microcontrollers" title="Permanent link">¶</a></h2>
+<h2 id="notes-on-33v-vs-5v-microcontrollers">Notes on 3.3V vs 5V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr><a class="headerlink" href="#notes-on-33v-vs-5v-microcontrollers" title="Permanent link">¶</a></h2>
 <p>It's important to note that the newer generations of <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> almost always operate at 3.3 volts rather than 5 volts.</p>
 <h3 id="digital-io">Digital IO<a class="headerlink" href="#digital-io" title="Permanent link">¶</a></h3>
-<p>For some, like the STM32F4xx range, this is largely a non-issue as many of their digital I/O pins are designed to be 5V tolerant, meaning your existing digital sensors, serial devices, and <abbr title="(Inter-Integrated Circuit, pronounced &quot;eye-squared-see&quot;) is a synchronous, multi-controller/multi-target serial communication protocol">I2C</abbr> devices running at 5V are expected to be compatible. Outputs may need further consideration though, as while a "high" signal at 3v3 will trigger most 5V input logic devices, in some rare instances it can potentially not provide a high enough voltage. Using level shifters for digital outputs will resolve these issues, and if you want an extra layer of caution, you can use level shifters for the digital inputs as well.</p>
-<p>For others that are not 5V tolerant, such as the ESP32, connecting accessories with 5V outputs to the ESP32's input <strong>will</strong> cause damage to the <abbr title="ESP32, Nucleo, or Arduino Mega">microcontroller</abbr>. Therefore, for ESP32 and similar 3v3-only <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> digital input level shifters is <strong>mandatory</strong>. For digital outputs from 3v3 <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> you may find most accessories with 5V inputs will accept 3v3 as a correct "logic 1".</p>
+<p>For some, like the STM32F4xx range, this is largely a non-issue as many of their digital I/O pins are designed to be 5V tolerant, meaning your existing digital sensors, serial devices, and <abbr title="(Inter-Integrated Circuit, pronounced &quot;eye-squared-see&quot;) is a synchronous, multi-controller/multi-target serial communication protocol">I2C</abbr> devices running at 5V are expected to be compatible. Outputs may need further consideration though, as while a "high" signal at 3.3V will trigger most 5V input logic devices, in some rare instances it can potentially not provide a high enough voltage. Using level shifters for digital outputs will resolve these issues, and if you want an extra layer of caution, you can use level shifters for the digital inputs as well.</p>
+<p>For others that are not 5V tolerant, such as the ESP32, connecting accessories with 5V outputs to the ESP32's input <strong>will</strong> cause damage to the <abbr title="ESP32, Nucleo, or Arduino Mega">microcontroller</abbr>. Therefore, for ESP32 and similar 3.3V-only <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> digital input level shifters is <strong>mandatory</strong>. For digital outputs from 3.3V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> you may find most accessories with 5V inputs will accept 3.3V as a correct "logic 1".</p>
 <h3 id="analog-io">Analog IO<a class="headerlink" href="#analog-io" title="Permanent link">¶</a></h3>
-<p>However, <strong>ALL</strong> 3v3 <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> require analog inputs to be restricted to no more than 3.3V. This means only some <abbr title="Also referred to as a 'motor controller' or 'motor shield'">Motor Driver</abbr> boards are compatible unmodified with 3v3 <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> to read output current. For the moment we recommend the genuine Ardiuno <abbr title="Also referred to as a 'motor controller' or 'motor shield'">Motor Driver</abbr> R3, and only the R3 version of it. Motor Drivers such as the Deek Robot can be modified readily enough. We will document this, but in the meantime ask on the Discord server.</p>
+<p>However, <strong>ALL</strong> 3.3V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> require analog inputs to be restricted to no more than 3.3V. This means only some <abbr title="Also referred to as a 'motor controller' or 'motor shield'">Motor Driver</abbr> boards are compatible unmodified with 3.3V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr> to read output current. For the moment we recommend the genuine Arduino <abbr title="Also referred to as a 'motor controller' or 'motor shield'">Motor Driver</abbr> R3, and only the R3 version of it. Motor Drivers such as the Deek Robot can be modified readily enough. We will document this, but in the meantime ask on the Discord server.</p>
 <div class="admonition note">
-<p class="admonition-title">Some devices are already 3v3v</p>
-<p>Some devices such as the ESP01 WiFi board and HC05/06 Bluetooth boards are already 3v3 devices, so if you have set these up with level shifters, the level shifters will no longer be required when using 3v3 <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr>.</p>
+<p class="admonition-title">Some devices are already 3.3v</p>
+<p>Some devices such as the ESP01 WiFi board and HC05/06 Bluetooth boards are already 3.3V devices, so if you have set these up with level shifters, the level shifters will no longer be required when using 3.3V <abbr title="ESP32, Nucleo, or Arduino Mega">microcontrollers</abbr>.</p>
 </div>
 <h2 id="boards-for-which-support-has-been-discontinued">Boards for which support has been discontinued<a class="headerlink" href="#boards-for-which-support-has-been-discontinued" title="Permanent link">¶</a></h2>
 <p>These boards were previously supported, but current versions of the <strong>EX-CommandStation</strong> software no longer do.</p>
@@ -13212,7 +13217,7 @@
 <p>If the board supports stackable shields.  UNO, Mega = Supports both Uno/Mega shields, - = no shield format&nbsp;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 7 in the text">↩</a></p>
 </li>
 <li id="fn:10">
-<p>Will continue to be supported, but will no longer receive software updates from version 6.0 other than bug fixes&nbsp;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref2:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref3:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref4:10" title="Jump back to footnote 8 in the text">↩</a></p>
+<p>Will continue to be supported, but will no longer receive software updates from version 6.0 other than bug fixes&nbsp;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref2:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref3:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref4:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref5:10" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref6:10" title="Jump back to footnote 8 in the text">↩</a></p>
 </li>
 </ol>
 </div>
@@ -13236,7 +13241,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 10, 2026 12:07:00 UTC">December 10, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 25, 2026 23:58:00 UTC">December 25, 2026</span>
   </span>
 
     
