@@ -12,5 +12,5 @@ Also refer to [Complex Build - ESP32](../../../diy/esp32.md) for a general overv
 
 - [WeMos D1 R32 + EX8874](esp32-ex8874.md). Also described in the WeMos D1 R32/ESPDUINO-32 section below
 - [ACEBOTT ESP32 Max v1.0 + EX8874](esp32-acebott.md)  This requires fewer hardware modifications than the WeMos D1 R32
-- [Keyestudio IOT ESP32 PLUS Development Board + EX8874](esp32-keyestudio.md)  This requires fewer hardware modifications than the WeMos D1 R32
+- [Keyestudio IOT ESP32 PLUS Development Board + EX-8874](esp32-keyestudio.md)  This requires fewer hardware modifications than the WeMos D1 R32
 - [ESP32 + L298 Shields (Genuine Arduino R3)](esp32-l298-shield.md)

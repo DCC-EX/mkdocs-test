@@ -10,7 +10,7 @@ We encourage our users to reference this ahead of requesting support as there's 
 
 - Why isn't my train responding to my throttle commands?
 
-    - A loco must be on a DCC **MAIN** track to respond to throttle commands, this is typically output A on an EX-CSB1, EX8874 shield, or Arduino R3 motor shield
+    - A loco must be on a DCC **MAIN** track to respond to throttle commands, this is typically output A on an **EX-CSB1**, **EX-8874** shield, or Arduino R3 motor shield
     - The DCC **MAIN** track must be powered on either via your throttle software or `<1>` in the serial console
     - If your DCC loco has been configured for a consist, you must control it from the consist address, not the loco address. The lights can be switched on/off at the loco address but the loco will not move unless you use the consist address.
 

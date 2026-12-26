@@ -43,10 +43,10 @@ i.e. ``Power SC`` means the same as either ``Power Ab`` or ``Power bA``.
 If your power supply is less than 5A, add a line in config.h to set overcurrent reporting lower - 90% of track power supply.  
 [motor-shield-max-current](../../../reference/configuration/advanced-config-h.md#motor-shield-max-current)
 
-## EX8874 on CSB1
+## EX-8874 on CSB1
 
-EX8874 on CSB1 requires no modifications to the EX8874 solder pads.  
-A second identical power supply or Y-cable will be needed for the EX88874 track power.
+**EX-8874** on an **EX-CSB1* requires no modifications to the **EX-8874** solder pads.  
+A second identical power supply or Y-cable will be needed for the **EX-8874** track power.
 
 ## Startup - Tracks / Power
 

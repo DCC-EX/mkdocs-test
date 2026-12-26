@@ -47,7 +47,7 @@ To use this in Discord, simply surround your code or configuration snippets in t
 
 ````console
 ```
-// config.h entry for the EX8874
+// config.h entry for the EX-8874
 #define MOTORSHIELD EX8874_SHIELD
 ```
 ````
