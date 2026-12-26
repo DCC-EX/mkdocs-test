@@ -41,6 +41,8 @@ hide:
     - Voltage divider resistor circuit is used to reduce the voltage from the op-amp
       ![Voltage divider resistors](../../../_static/images/esp32/voltage-divider-circuit.png){ width=90% }
 
+![L982 Resistor modification](../../../_static/images/esp32/L982%20resistors.png){ width=300px }
+
 ---
 
 - **Motor define - STANDARD_MOTOR_SHIELD**
@@ -53,7 +55,14 @@ hide:
         new MotorDriver(23/*11*/, 18/*13*/, UNUSED_PIN, 12/*8*/, 34/*A3*/, 0.70, 1500, UNUSED_PIN)
     ```
 
-![L298 WeMos R1 D32 table](../../../_static/images/esp32/espduino-32-l298-x1b.png){: style="width: 80%"}
+<!-- ![L298 WeMos R1 D32 table](../../../_static/images/esp32/espduino-32-l298-x1b.png){: style="width: 80%"} -->
+
+***One board - L982 shield - Wemos R1 D32 - ESP32Duino***
+
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/>Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|A|<span style="color:Olive">35 pA2</span>|25 p3|19 p12|13 p9|<span style="color:grey">unused</span>|Default pins|
+|B|<span style="color:Olive">34 pA3</span>|23 p11|18 p13|12 p8|<span style="color:grey">unused</span>|<span style="color:Olive">Use pins A2,A3</span>|
 
 ---
 
@@ -68,7 +77,14 @@ hide:
     #define MOTOR_SHIELD_TYPE L298_ACEBOTT_ESP32
     ```
 
-![L298 ACEBOTT table](../../../_static/images/esp32/acebott-l298-x1b.png){: style="width: 80%"}
+<!-- ![L298 ACEBOTT table](../../../_static/images/esp32/acebott-l298-x1b.png){: style="width: 80%"} -->
+
+***One board - L982 shield - ACEBOTT ESP32 Max 1.0***
+
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/>Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|A|<span style="color:Olive">34 pA2</span>|26 p3|16 p12|19 p9|<span style="color:grey">unused</span>|Default pins|
+|B|<span style="color:Olive">35 pA3</span>|17 p11|5 p13|23 p8|<span style="color:grey">unused</span>|<span style="color:Olive">Use pins A2,A3</span>|
 
 ---
 
@@ -83,4 +99,11 @@ hide:
     #define MOTOR_SHIELD_TYPE L298_KEYES_ESP32
     ```
 
-![L298 Keyestudio table](../../../_static/images/esp32/keyestudio-l298-x1b.png){: style="width: 80%"}
+<!-- ![L298 Keyestudio table](../../../_static/images/esp32/keyestudio-l298-x1b.png){: style="width: 80%"} -->
+
+***One board - L982 shield - KeyStudio IOT ESP32PLUS Development Board***
+
+|<br/>output|Current<br/>Sense|*PWM*<br/>Enable|*DIR*<br/>Signal|<br/>Brake|<br/>Fault|<br/>Notes|
+|:--:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----|
+|A|<span style="color:Olive">34 pA2</span>|25 p3|19 p12|13 p9|<span style="color:grey">unused</span>|Default pins|
+|B|<span style="color:Olive">35 pA3</span>|23 p11|18 p13|12 p8|<span style="color:grey">unused</span>|<span style="color:Olive">Use pins A2,A3</span>|
