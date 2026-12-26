@@ -41,7 +41,7 @@ hide:
     - Voltage divider resistor circuit is used to reduce the voltage from the op-amp
       ![Voltage divider resistors](../../../_static/images/esp32/voltage-divider-circuit.png){ width=90% }
 
-![L982 Resistor modification](../../../_static/images/esp32/L982%20resistors.png){ width=300px }
+![L298 Resistor modification](../../../_static/images/esp32/l298-resistors.png){ width=300px }
 
 ---
 
