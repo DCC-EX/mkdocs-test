@@ -27,7 +27,7 @@
     
     
       
-        <title>Acebott + EX8874 - DCC-EX Model Train Control, Animation &amp; Automation</title>
+        <title>Acebott + EX-8874 - DCC-EX Model Train Control, Animation &amp; Automation</title>
       
     
     
@@ -125,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Acebott + EX8874
+              Acebott + EX-8874
             
           </span>
         </div>
@@ -572,7 +572,7 @@
       <li class="md-breadcrumbs__item" style="display: flex; align-items: center; gap: 8px;">
         <span style="opacity: 0.35; color: var(--md-typeset-color);">|</span>
         <span class="md-breadcrumbs__link" style="color: var(--md-typeset-color); font-weight: 700;">
-          Acebott + EX8874
+          Acebott + EX-8874
         </span>
       </li>
     
@@ -10129,6 +10129,8 @@
       
         
       
+        
+      
     
     
     
@@ -10195,7 +10197,7 @@
   <span class="md-ellipsis">
     
   
-    WeMos D1 R32 + EX8874
+    WeMos D1 R32 + EX-8874
   
 
     
@@ -10232,7 +10234,7 @@
   <span class="md-ellipsis">
     
   
-    Acebott + EX8874
+    Acebott + EX-8874
   
 
     
@@ -10250,7 +10252,7 @@
   <span class="md-ellipsis">
     
   
-    Acebott + EX8874
+    Acebott + EX-8874
   
 
     
@@ -10298,10 +10300,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ioref-voltage" class="md-nav__link">
+  <a href="#incorrect-ioref-voltage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        IOREF voltage
+        Incorrect IOREF voltage
       
     </span>
   </a>
@@ -10420,7 +10422,35 @@
   <span class="md-ellipsis">
     
   
-    Keyestudio + EX8874
+    Keyestudio + EX-8874
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ioref-incorrect-voltage-fix/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <br>EX-8874 Incorrect IOREF
   
 
     
@@ -13030,10 +13060,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ioref-voltage" class="md-nav__link">
+  <a href="#incorrect-ioref-voltage" class="md-nav__link">
     <span class="md-ellipsis">
       
-        IOREF voltage
+        Incorrect IOREF voltage
       
     </span>
   </a>
@@ -13242,7 +13272,7 @@
 <p class="admonition-title">ACEBOTT Beta Testing</p>
 <p>Please note that the ACEBOTT board is currently in Beta testing, so this information may change at any time. If using this board, we highly recommend joining our <a href="../../../../support/discord/">Discord server</a> and request access to the <code>#beta-testing</code> channel.</p>
 </div>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../_static/images/esp32/esp32-acebott.png" data-title="ACEBOTT ESP32" data-desc-position="bottom"><img align="right" alt="ACEBOTT ESP32" src="../../../../_static/images/esp32/esp32-acebott.png" width="40%"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../_static/images/esp32/esp32-acebott.png" data-title="ACEBOTT ESP32" data-desc-position="bottom"><img align="right" alt="ACEBOTT ESP32" src="../../../../_static/images/esp32/esp32-acebott.png" width="200px"></a></p>
 <h2 id="acebott-esp32-max-v10">ACEBOTT ESP32 Max v1.0<a class="headerlink" href="#acebott-esp32-max-v10" title="Permanent link">¶</a></h2>
 <ul>
 <li>Limited testing has been done with this board.</li>
@@ -13260,12 +13290,15 @@
 </ul>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../_static/images/esp32/esp32-acebott-ioref.png" data-title="ACEBOTT IOREF" data-desc-position="bottom"><img align="right" alt="ACEBOTT IOREF" src="../../../../_static/images/esp32/esp32-acebott-ioref.png" width="10%"></a>
 <a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../../_static/images/esp32/ioref-override.png" data-title="EX8874 IOREF" data-desc-position="bottom"><img align="right" alt="EX8874 IOREF" src="../../../../_static/images/esp32/ioref-override.png" width="25%"></a></p>
-<h2 id="ioref-voltage">IOREF voltage<a class="headerlink" href="#ioref-voltage" title="Permanent link">¶</a></h2>
+<h2 id="incorrect-ioref-voltage">Incorrect IOREF voltage<a class="headerlink" href="#incorrect-ioref-voltage" title="Permanent link">¶</a></h2>
+<p>The <strong>EX-8874</strong> requires IOREF voltage at 3.3V when used with ESP32 or other 3.3V microprocessors.</p>
+<p><span style="color:red"><strong>Warning:</strong></span> Without modification the ADC inputs and <abbr title="(Inter-Integrated Circuit, pronounced &quot;eye-squared-see&quot;) is a synchronous, multi-controller/multi-target serial communication protocol">I2C</abbr> pins will receive up to 5V when the IOREF pin is 5V which will damage the ESP32 board and likely destroy it. <em><strong>As such it is vital that the modifications below are made.</strong></em></p>
 <ul>
 <li>The IOREF pin location has the 5V pin.  If the pin on the <strong>EX-8874</strong> is bent, the IOREF could be jumpered to 3V3 pin on the <strong>EX-8874</strong>.</li>
 <li>The preferable work-around to the incorrect 5V pin is to modify the <strong>EX-8874</strong>, using the <strong>3V3 IOREF Override</strong> solder pad on the <strong>EX-8874</strong>. If voltage is not correct, the ADC inputs will receive up to 5V when the IOREF pin is 5V.</li>
 <li>When using the 3V3 IOREF Override, bend the IOREF pin or confirm that the trace connecting the pin is completely cut.</li>
 </ul>
+<p>See the <a href="../ioref-incorrect-voltage-fix/">Incorrect IOREF voltage page</a> for details on how to correct the IOREF voltage for this board combination.</p>
 <h2 id="missing-015v-adc-range-of-the-esp32">Missing 0.15V ADC range of the ESP32<a class="headerlink" href="#missing-015v-adc-range-of-the-esp32" title="Permanent link">¶</a></h2>
 <p>While you will be able to drive locos without difficulties With the ACEBOTT board + <strong>EX-8874</strong> <abbr title="Also referred to as a 'motor controller' or 'motor shield'">motor driver</abbr>, you may have difficulties reading <abbr title="Configuration Variables (DCC Decoders)">CVs</abbr> on <em>some</em> decoders.  This is due to the missing 0.15V ADC range of the ESP32.</p>
 <p>To overcome this you may need to add a 47k resistor from A1 of the ESP32 to 3V3.</p>
@@ -13469,7 +13502,7 @@ Note: These are the 'sense' pins.</p>
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 26, 2026 22:34:24 UTC">December 26, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 26, 2026 23:56:30 UTC">December 26, 2026</span>
   </span>
 
     
@@ -13512,7 +13545,7 @@ Note: These are the 'sense' pins.</p>
       <nav class="md-footer__inner md-grid" aria-label="Footer" hidden="">
         
           
-          <a href="../esp32-ex8874/" class="md-footer__link md-footer__link--prev" aria-label="Previous: WeMos D1 R32 + EX8874">
+          <a href="../esp32-ex8874/" class="md-footer__link md-footer__link--prev" aria-label="Previous: WeMos D1 R32 + EX-8874">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
@@ -13522,20 +13555,20 @@ Note: These are the 'sense' pins.</p>
                 Previous
               </span>
               <div class="md-ellipsis">
-                WeMos D1 R32 + EX8874
+                WeMos D1 R32 + EX-8874
               </div>
             </div>
           </a>
         
         
           
-          <a href="../esp32-keyestudio/" class="md-footer__link md-footer__link--next" aria-label="Next: Keyestudio + EX8874">
+          <a href="../esp32-keyestudio/" class="md-footer__link md-footer__link--next" aria-label="Next: Keyestudio + EX-8874">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Keyestudio + EX8874
+                Keyestudio + EX-8874
               </div>
             </div>
             <div class="md-footer__button md-icon">
