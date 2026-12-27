@@ -5,13 +5,13 @@ hide:
 
 # Keyestudio IOT ESP32 PLUS Development Board *+* EX-8874
 
-![Keyestudio ESP32](../../../_static/images/esp32/keyestudio-iot-esp32-plus.png){ width=30% align=right }
-
 !!! note "Keyestudio ESP32 Beta Testing"
 
     Please note that the Keyestudio ESP32 board is currently in Beta testing, so this information may change at any time. If using this board, we highly recommend joining our [Discord server](/support/discord.md) and request access to the `#beta-testing` channel.
 
 ## Keyestudio IOT ESP32 PLUS Development Board
+
+![Keyestudio ESP32](../../../_static/images/esp32/keyestudio-iot-esp32-plus.png){ width=200px align=right }
 
 - Please report any anomalies when using the pins in the suggested custom motor defines.
 - A custom motor define is required when using the **Keyestudio IOT ESP32 PLUS Development board**, as the pins are in different locations *VS* the WeMos ESP32.
@@ -26,19 +26,19 @@ hide:
 
 ## Incorrect IOREF voltage
 
-![ACEBOTT IOREF](../../../_static/images/esp32/esp32-keyestudio-ioref.png){ width=15% align=left }
+![Keystudio IOREF](../../../_static/images/esp32/esp32-keyestudio-ioref.png){ width=15% align=left }
 
 The pin in the IOREF location is 5V and labelled `5V` on the board.
 
-EX-8874 requires IOREF voltage at 3.3V when used with ESP32 or other 3.3V microprocessors.
+The **EX-8874** requires IOREF voltage at 3.3V when used with ESP32 or other 3.3V microprocessors.
 
-<span style="color:red">Warning:</span> Without modification the ADC inputs and I2C pins will receive up to 5V when the IOREF pin is 5V which will damage the ESP32 board and likely destroy it. ***As such it is vital that the modifications below are made.***
+<span style="color:red">**Warning:**</span> Without modification the ADC inputs and I2C pins will receive up to 5V when the IOREF pin is 5V which will damage the ESP32 board and likely destroy it. ***As such it is vital that the modifications below are made.***
 
-- Option A: The prefered work-around to the incorrect 5V pin is to modify the EX-8874, using the `3V3 IOREF Override` solder pad on the EX-8874.
+- Option A: The preferred work-around to the incorrect 5V pin is to modify the EX-8874, using the `3V3 IOREF Override` solder pad on the EX-8874.
 
 - Option B: The `IOREF` pin location is labelled `5V`.  An acceptable workaround that does not require soldering is for the corresponding pin on the EX-8874 to be bent out, and the `IOREF` to be jumpered to `3V3` header on the EX-8874.
 
-See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix_not_in_nav.md) for details on how to correct the IOREF voltage for this board combination.
+See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix.md) for details on how to correct the IOREF voltage for this board combination.
 
 ## Missing 0.15V ADC range of the ESP32
 
@@ -87,7 +87,7 @@ Add the following lines to your `config.h` and remove any existing `#define MOTO
 ## Stacked EX-8874
 
 - Reminder: No modifications are needed when stacking an EX-8874 on an **EX-CSB1** for 4 track outputs.
-- **IOREF:** The IOREF override is also needed for the top shield. See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix_not_in_nav.md) for details.
+- **IOREF:** The IOREF override is also needed for the top shield. See the [Incorrect IOREF voltage page](./ioref-incorrect-voltage-fix.md) for details.
 - **VIN:** Refer to instructions on [cutting the VIN trace and disabling the regulator](../../../products/ex-motorshield8874/ex-motorshield8874.md/#steps-to-stack) for the top EX-8874. (See Option 1 below.)
 
 - Stacking (2) motor shields on Keystudio ESP32 requires ***additional*** modification of the second/top shield:

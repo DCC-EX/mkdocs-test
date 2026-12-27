@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-#  ESP32 + L298 Shields
+# ESP32 + L298 Shields
 
 ![Genuino Arduino R3](../../../_static/images/esp32/espduino-32-motor-shield-fritzing.png){ width=40% align=right }
 
@@ -49,13 +49,10 @@ hide:
 | 5K | A0 to A2 | A1 to A3 |
 | 20K | GND to A2 | GND to A3 |
 | 100K | | 3V3 to A3 |
-| | 
+| |
 | IOREF to 3V3 |
 
-
-
 ![L298 Resistor modification](../../../_static/images/esp32/l298-resistors.png){ width=300px }
-
 
 ---
 
